@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CollegeMate Chatbot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#" class="brand">CollegeMate Chatbot</a>
+      <div class="topbar-action">
+        <span id="connection-status" class="status-text" aria-live="polite">Checking...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-container">
+    <div id="global-error" class="error-banner hidden" role="alert"></div>
+
+    <section id="chatbot-section" class="panel chat-panel chat-only" aria-labelledby="chat-heading">
+      <div class="chat-header">
+        <div>
+          <h1 id="chat-heading">CollegeMate AI Chatbot</h1>
+          <p id="chat-college-context" class="meta-text">Active mode: All Colleges</p>
+        </div>
+        <div class="chat-controls">
+          <label for="college-select" class="sr-only">Select College</label>
+          <select id="college-select" class="college-select" aria-label="Select College">
+            <option value="all">All Colleges</option>
+          </select>
+          <button id="clear-chat-btn" type="button" class="secondary-btn">Clear</button>
+        </div>
+      </div>
+
+      <div id="chat-messages" class="chat-messages" aria-live="polite"></div>
+
+      <div id="chat-loading" class="chat-loading hidden">Finding the exact answer...</div>
+      <div id="chat-error" class="error-banner compact hidden" role="alert"></div>
+
+      <form id="chat-form" class="chat-form">
+        <label for="chat-input" class="sr-only">Ask a question</label>
+        <input
+          id="chat-input"
+          type="text"
+          placeholder="Ask your question about any college or all colleges..."
+          autocomplete="off"
+          required
+        />
+        <button id="send-btn" type="submit" class="primary-btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

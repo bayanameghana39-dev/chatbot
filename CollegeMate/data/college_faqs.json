@@ -1,0 +1,272 @@
+{
+  "kl-university": [
+    {
+      "domain": "admissions",
+      "question": "What is the B.Tech admission process at KL University?",
+      "answer": "KL University admits B.Tech students primarily through KLEEE (KL Engineering Entrance Examination), as well as valid JEE Main, JEE Advanced, and AP/TS EAPCET ranks. Applicants register online, pay the application fee (approx. ₹1,000), take KLEEE or submit national/state scores, attend institutional counselling, verify documents, and pay the initial seat confirmation fee."
+    },
+    {
+      "domain": "fees",
+      "question": "Are scholarships available at KL University?",
+      "answer": "Yes. KL University provides merit scholarships offering 10% to 100% tuition fee waivers based on KLEEE rank, JEE Main percentile, 10+2 marks, AP/TS EAPCET rank, and sports/cultural achievements, typically requiring students to maintain a strong CGPA (such as 8.0+) without backlogs to renew."
+    },
+    {
+      "domain": "courses",
+      "question": "Which B.Tech specializations are offered at KL University?",
+      "answer": "KL University offers 4-year B.Tech degrees in CSE, AI & Data Science, ECE, CSIT, EEE, Mechanical, Civil, Biotechnology, and IoT, with honours/minor pathways and specializations like AI & ML, Cyber Security, Cloud Computing, and VLSI."
+    },
+    {
+      "domain": "internships",
+      "question": "How do internships and Practice School work at KL University?",
+      "answer": "KL University integrates internships into the curriculum via summer internships and a final-year Practice School / industry immersion program coordinated by its Industry Relations office and supported by Center of Excellence labs."
+    },
+    {
+      "domain": "placements",
+      "question": "What are the placement highlights for KL University?",
+      "answer": "For the 2024-25 cycle, KL University reports marquee packages reaching ₹55–₹81 LPA in select top offers and typical average/median packages around ₹7.5–₹9.5 LPA, with recruiters including Amazon, Microsoft, TCS, Infosys, Wipro, Accenture, and Deloitte."
+    }
+  ],
+  "iit-tirupati": [
+    {
+      "domain": "admissions",
+      "question": "How can I get B.Tech admission into IIT Tirupati?",
+      "answer": "Admission to IIT Tirupati B.Tech programs is strictly through JEE Advanced followed by centralized JoSAA counselling. You must first qualify JEE Main, clear JEE Advanced, meet Class 12 board criteria (75% for Gen/OBC/EWS or 65% for SC/ST/PwD, or top 20 percentile), and select IIT Tirupati branches during JoSAA choice filling."
+    },
+    {
+      "domain": "fees",
+      "question": "What are the B.Tech fees and fee waivers at IIT Tirupati?",
+      "answer": "B.Tech tuition at IIT Tirupati is ₹1,00,000 per semester (₹2,00,000/year), plus approx. ₹15,000–₹25,000/year in institute charges and ₹40,000–₹55,000/year for hostel and mess. SC/ST/PwD students and students with family income below ₹1 Lakh get a 100% tuition waiver; family income between ₹1 Lakh and ₹5 Lakhs gets a 2/3rd tuition remission."
+    },
+    {
+      "domain": "courses",
+      "question": "What B.Tech branches are available at IIT Tirupati?",
+      "answer": "IIT Tirupati offers 4-year B.Tech degrees in Computer Science & Engineering, Electrical Engineering, Mechanical Engineering, Chemical Engineering, Civil Engineering, and Engineering Physics, along with Minor/Honours options."
+    },
+    {
+      "domain": "internships",
+      "question": "How does the CDC manage internships at IIT Tirupati?",
+      "answer": "The Career Development Centre (CDC) conducts a formal campus internship season starting in the 3rd year for 8–10 week summer internships after the 6th semester, spanning software, VLSI, R&D, and faculty/international research fellowships, often converting into Pre-Placement Offers (PPOs)."
+    },
+    {
+      "domain": "placements",
+      "question": "What are the placement opportunities at IIT Tirupati?",
+      "answer": "Managed by the Career Development Centre (CDC), recent NIRF/CDC trends show B.Tech median packages scaling up to ~₹15 LPA (with CSE averages reaching ~₹22–23 LPA in strong cycles). Around 55%–60%+ secure direct CDC placements and ~20%–25%+ pursue higher studies, with recruiters like Amazon, Microsoft, Samsung, MathWorks, and L&T."
+    }
+  ],
+  "vignan-university": [
+    {
+      "domain": "admissions",
+      "question": "How is B.Tech admission conducted at Vignan University (VFSTR)?",
+      "answer": "Vignan University (Vadlamudi) admits B.Tech students through V-SAT (its computer-based entrance test), as well as JEE Main, JEE Advanced, and AP/TS EAPCET ranks, provided candidates have 60% aggregate in 10+2 PCM/PCB."
+    },
+    {
+      "domain": "fees",
+      "question": "What is the B.Tech fee and scholarship structure at Vignan University?",
+      "answer": "Total 4-year B.Tech tuition at Vignan ranges approximately from ₹5.0 Lakhs for core branches up to ₹11.40–₹12.00 Lakhs for CSE/AI/IT specializations (2024-25 reference). Merit scholarships of 25%, 50%, and 75% tuition waivers are offered to top V-SAT, JEE, and EAPCET rankers."
+    },
+    {
+      "domain": "courses",
+      "question": "What courses and specializations does Vignan University offer?",
+      "answer": "Vignan offers B.Tech in CSE, AI & ML, Data Science, Cyber Security, IT, ECE, EEE, Mechanical, Civil, Chemical, Biotechnology, Agricultural Engineering, and Food Technology, alongside M.Tech, MBA, MCA, Pharmacy, Law, and Ph.D."
+    },
+    {
+      "domain": "internships",
+      "question": "What internship support is available at Vignan University?",
+      "answer": "Vignan mandates summer and 8th-semester industry internships supported by its Training & Placement Cell and corporate partners like TCS, Efftronics, Veda IIT, Infosys Springboard, and Cisco Networking Academy."
+    },
+    {
+      "domain": "placements",
+      "question": "What are the placement statistics for Vignan University?",
+      "answer": "Vignan reports an ~85% placement rate for eligible candidates in 2024-25 disclosures, with top packages reaching up to ₹45 LPA and typical average packages between ₹4.0 and ₹5.5 LPA from recruiters like Accenture, TCS, Cognizant, IBM, Amazon, Deloitte, and HCL."
+    }
+  ],
+  "andhra-university-coe": [
+    {
+      "domain": "admissions",
+      "question": "How do I join Andhra University College of Engineering (AUCE) for B.Tech?",
+      "answer": "Regular B.Tech admissions at AUCE Visakhapatnam are conducted strictly via AP EAPCET rank through APSCHE centralized online web counselling. Candidates need 10+2 PCM (45% aggregate; 40% reserved) and must select AUCE in web options."
+    },
+    {
+      "domain": "fees",
+      "question": "What is the difference between Regular and Self-Finance fees at AUCE?",
+      "answer": "Regular Convener Quota B.Tech seats at AUCE cost approximately ₹45,000–₹50,000 per year (with state fee reimbursement available for eligible students), whereas Self-Finance category seats cost roughly ₹1,50,000–₹2,00,000+ per year depending on the branch."
+    },
+    {
+      "domain": "courses",
+      "question": "Which B.Tech branches are offered at AUCE Visakhapatnam?",
+      "answer": "AUCE offers B.Tech in CSE, ECE, EEE, Mechanical, Civil, Chemical, Biotechnology, Instrumentation, and Metallurgical Engineering, along with B.Tech+M.Tech Dual Degrees, B.Arch, M.Tech, MCA, and Ph.D. programs."
+    },
+    {
+      "domain": "internships",
+      "question": "What internship opportunities exist around AUCE Visakhapatnam?",
+      "answer": "Following APSCHE mandatory internship norms, AUCE students intern at major Visakhapatnam industrial and PSU establishments including RINL (Steel Plant), HPCL, HSL, NTPC, and DRDO/NSTL, as well as IT SEZ companies."
+    },
+    {
+      "domain": "placements",
+      "question": "What are the placement details for AUCE Visakhapatnam?",
+      "answer": "AUCE's placement cell hosts companies like Amazon, Microsoft, Infosys, TCS, Wipro, Accenture, IBM, and L&T. Recent UG median packages historically range around ₹4.5–₹7.5 LPA depending on the branch, with peak CSE/ECE offers scaling above ₹20+ LPA."
+    }
+  ],
+  "gitam-university": [
+    {
+      "domain": "admissions",
+      "question": "What entrance exams are accepted for B.Tech at GITAM University?",
+      "answer": "GITAM Visakhapatnam admits B.Tech students via GAT (GITAM Admission Test) as well as valid JEE Main, AP EAPCET, and TS EAMCET scores, requiring at least 60% aggregate in 10+2 PCM."
+    },
+    {
+      "domain": "fees",
+      "question": "What are the B.Tech fees and scholarships at GITAM Visakhapatnam?",
+      "answer": "In 2024-25 reference data, GITAM Visakhapatnam tuition is approx. ₹2,04,200/semester for CSE & specializations, ₹1,54,700/semester for ECE/Biotech/Robotics, and ₹1,00,700/semester for Civil/Mechanical/Electrical & Computer Engineering. GITAM awards 15%–100% merit scholarships based on GAT, JEE Main, and EAPCET ranks."
+    },
+    {
+      "domain": "courses",
+      "question": "What B.Tech branches and minors does GITAM Visakhapatnam offer?",
+      "answer": "GITAM offers B.Tech in CSE (with AI & ML, Data Science, Cyber Security, IoT), ECE, Electrical & Computer Engineering, Mechanical, Civil, Biotechnology/Biomedical, and Aerospace (campus-dependent), with flexible minors."
+    },
+    {
+      "domain": "internships",
+      "question": "What are the internship opportunities for CSE students at GITAM?",
+      "answer": "GITAM's Career Guidance Centre (GCGC) organizes 5th/6th-semester corporate internship drives for CSE students in software development, cloud, data science, and cybersecurity, alongside AICTE virtual internships and startup projects through the Venture Development Centre (VDC)."
+    },
+    {
+      "domain": "placements",
+      "question": "How are placements at GITAM Visakhapatnam?",
+      "answer": "Managed by GCGC, GITAM's B.Tech median salary package hovers around ₹4.8 LPA (2023-24/2024-25 reference), with verified recruiters including Amazon, HCL, Genpact, Collins Aerospace, Berkadia, Reliance, TCS, and Infosys."
+    }
+  ],
+  "jntuk-kakinada": [
+    {
+      "domain": "admissions",
+      "question": "What is the admission process for JNTUK Kakinada (UCEK)?",
+      "answer": "Admissions to B.Tech at JNTUK University College of Engineering Kakinada are conducted solely via AP EAPCET ranks through APSCHE centralized web counselling, following state merit and reservation rules."
+    },
+    {
+      "domain": "fees",
+      "question": "What are the regular vs. self-financed B.Tech fees at JNTUK Kakinada?",
+      "answer": "Regular B.Tech branches at JNTUK Kakinada cost approximately ₹40,000–₹42,000 per year (eligible for AP state fee reimbursement), whereas Self-Financed/Special branches such as Chemical or Petroleum/Petrochemical cost approximately ₹1,80,000 per year."
+    },
+    {
+      "domain": "courses",
+      "question": "Which B.Tech courses are offered at JNTUK UCEK?",
+      "answer": "UCEK Kakinada offers B.Tech in CSE, ECE, EEE, Mechanical, Civil, Chemical, and Petroleum/Petrochemical Engineering, along with M.Tech, MBA, MCA, and Ph.D. programs."
+    },
+    {
+      "domain": "internships",
+      "question": "What internships do JNTUK Kakinada students pursue?",
+      "answer": "Under APSCHE regulations, students complete summer and 8th-semester internships—energy/core students frequently intern at KG-basin organizations like ONGC, GAIL, and Coromandel, while CSE/ECE students intern at software/VLSI firms in Hyderabad and Bengaluru."
+    },
+    {
+      "domain": "placements",
+      "question": "What are the placement highlights at JNTUK Kakinada?",
+      "answer": "In 2024-25 disclosures, JNTUK UCEK recorded top individual offers up to ₹67 LPA (Google) alongside Commvault (₹35 LPA) and Flipkart (₹32.5 LPA), with a NIRF-reported UG median package around ₹5.0 LPA and recruiters like TCS, Accenture, HCL, and Darwinbox."
+    }
+  ],
+  "jntua-anantapur": [
+    {
+      "domain": "admissions",
+      "question": "How do I get admission into JNTUA Anantapur (CEA)?",
+      "answer": "B.Tech admission at JNTUA College of Engineering Anantapur is strictly based on AP EAPCET rank via APSCHE centralized web counselling, requiring 10+2 PCM with at least 45% aggregate (40% for reserved categories)."
+    },
+    {
+      "domain": "fees",
+      "question": "What is the B.Tech fee and hostel cost at JNTUA Anantapur?",
+      "answer": "Regular Convener Quota tuition at JNTUA CEA is highly subsidized at approximately ₹35,000–₹40,000 per year (~₹1.40 Lakhs for 4 years), eligible for state Jnanabhumi fee reimbursement. Government hostel and dividing mess fees average around ₹28,000–₹45,000/year."
+    },
+    {
+      "domain": "courses",
+      "question": "What B.Tech branches are available at JNTUA Anantapur?",
+      "answer": "JNTUA CEA offers 4-year B.Tech degrees in CSE, ECE, EEE, Mechanical, Civil, Chemical, and Biomedical Engineering, plus M.Tech, MBA, MCA, and Ph.D. programs."
+    },
+    {
+      "domain": "internships",
+      "question": "How do JNTUA Anantapur students prepare for and get internships?",
+      "answer": "Students complete mandatory summer and 8th-semester internships under APSCHE norms, taking advantage of proximity to Bengaluru tech companies and Rayalaseema's solar/automotive industrial hubs, supported by T&P Cell NOCs and coding workshops."
+    },
+    {
+      "domain": "placements",
+      "question": "What are the placement statistics at JNTUA Anantapur?",
+      "answer": "NIRF and institutional disclosures report a UG B.Tech median package around ₹4.20 LPA with highest recorded packages up to ~₹11 LPA, and recruiters including TCS, Infosys, Wipro, Accenture, Cognizant, Capgemini, FactSet, Hyundai, and Zoho."
+    }
+  ],
+  "vrsec-vijayawada": [
+    {
+      "domain": "admissions",
+      "question": "How does admission work at VRSEC (Siddhartha Academy of Higher Education)?",
+      "answer": "VRSEC Vijayawada (now part of SAHE Deemed-to-be University) admits B.Tech students through AP EAPCET, SEEE (Siddhartha Engineering Entrance Exam), and JEE Main scores, followed by merit counselling and document verification."
+    },
+    {
+      "domain": "fees",
+      "question": "What is the official B.Tech fee structure at VRSEC / SAHE?",
+      "answer": "Published SAHE/VRSEC 2024-25 disclosures list annual tuition as ₹2,25,000/year for CSE, IT, CSE (AI & ML), and AI & DS; ₹1,50,000/year for ECE; and ₹80,000/year for EEE, Civil, Mechanical, and EIE, plus a ₹10,000 one-time admission fee."
+    },
+    {
+      "domain": "courses",
+      "question": "Which B.Tech courses are offered at VRSEC Vijayawada?",
+      "answer": "VRSEC offers B.Tech in CSE, IT, CSE (AI & ML), AI & Data Science, ECE, EEE, Mechanical, Civil, and EIE, along with M.Tech, MBA, MCA, and Ph.D. programs."
+    },
+    {
+      "domain": "internships",
+      "question": "How does the IR&P Cell support internships at VRSEC?",
+      "answer": "VRSEC's Industry Relations & Placement (IR&P) Cell connects students with summer and 8th-semester internships through corporate labs (Cisco, AWS, Pega, Virtusa) and fintech/product partners, often leading to PPOs."
+    },
+    {
+      "domain": "placements",
+      "question": "What are the placement records at VRSEC Vijayawada?",
+      "answer": "VRSEC consistently delivers 1,200+ job offers annually with highest packages reaching up to ₹48.20 LPA (Amazon) and typical average packages of ₹5.0–₹6.0 LPA from recruiters like Amazon, Wells Fargo, Cisco, Pega Systems, Deloitte, TCS, and Infosys."
+    }
+  ],
+  "gmrit-rajam": [
+    {
+      "domain": "admissions",
+      "question": "How can I get B.Tech admission into GMRIT Rajam?",
+      "answer": "GMRIT admits B.Tech students primarily via AP EAPCET state web counselling (Convener Quota) and JEE Main / EAPCET merit pathways (Category-B), requiring 10+2 PCM with at least 45% aggregate (40% reserved)."
+    },
+    {
+      "domain": "fees",
+      "question": "What are the B.Tech fees and scholarships at GMRIT Rajam?",
+      "answer": "Approximate 4-year B.Tech tuition ranges from ₹6.0 Lakhs to ₹12.57 Lakhs depending on branch and admission pathway (2024-25 reference), with hostel charges up to ~₹99,000/year. Top AP EAPCET rankers (e.g., under 5,000) are eligible for substantial tuition and hostel fee waivers."
+    },
+    {
+      "domain": "courses",
+      "question": "What B.Tech branches are offered at GMRIT Rajam?",
+      "answer": "GMRIT offers 11 B.Tech branches: CSE, CSE (AI & ML), CSE (AI & DS), CSE (Cyber Security), IT, ECE, EEE, Mechanical, Civil, Chemical, and Power Engineering, plus M.Tech and Ph.D. programs."
+    },
+    {
+      "domain": "internships",
+      "question": "How does GMRIT's mandatory full-semester internship work?",
+      "answer": "GMRIT integrates a full-semester (6-month) Practice School / Industrial Internship in the senior year, placing students across GMR Group infrastructure/energy projects, core engineering plants, and IT firms with dual industry and faculty mentoring."
+    },
+    {
+      "domain": "placements",
+      "question": "What are the placement outcomes at GMRIT Rajam?",
+      "answer": "GMRIT reports ~95% placement success for eligible registered students, with peak packages reaching ₹31–₹40+ LPA in strong cycles and average/median packages around ₹3.6–₹4.55 LPA from TCS, Infosys, GMR Group, Cognizant, Accenture, HCL, and L&T Mindtree."
+    }
+  ],
+  "mits-madanapalle": [
+    {
+      "domain": "admissions",
+      "question": "What is the B.Tech admission process at MITS Madanapalle?",
+      "answer": "MITS admits B.Tech students primarily through AP EAPCET (APSCHE web counselling) for Convener Quota, as well as JEE Main, MITSUCET, and Category-B merit pathways, requiring 10+2 PCM (45%–50% aggregate)."
+    },
+    {
+      "domain": "fees",
+      "question": "What is the B.Tech fee structure at MITS Madanapalle?",
+      "answer": "Convener Quota (AP EAPCET) tuition typically ranges around ₹70,000–₹80,000 per year (eligible for state fee reimbursement), while Management/Category-B specialized computing streams range up to ₹6.4–₹7.92 Lakhs total over 4 years."
+    },
+    {
+      "domain": "courses",
+      "question": "Which B.Tech specializations does MITS Madanapalle offer?",
+      "answer": "MITS offers B.Tech in CSE, CSE (AI & ML - CAI), CSE (Data Science - CSD), Computer Science & Technology (CST), Artificial Intelligence (AI), ECE, EEE, Mechanical, and Civil Engineering, alongside M.Tech, MBA, MCA, and Ph.D."
+    },
+    {
+      "domain": "internships",
+      "question": "What internship support does MITS Madanapalle provide?",
+      "answer": "Through its Industry Institute Interaction Cell (IIIC) and Placement Cell, MITS facilitates AICTE-EduSkills virtual internships, summer internships, and final-semester internships—leveraging its proximity (~2.5–3 hours) to Bengaluru tech hubs."
+    },
+    {
+      "domain": "placements",
+      "question": "What are the placement highlights at MITS Madanapalle?",
+      "answer": "MITS's UG engineering median package ranges around ₹4.0–₹4.5 LPA (2023-24/2024-25 NIRF/institutional disclosures), with regular recruiters including Wipro, Cognizant, Infosys, TCS, Accenture, Tech Mahindra, Capgemini, and HCL."
+    }
+  ]
+}

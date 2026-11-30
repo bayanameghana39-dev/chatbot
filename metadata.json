@@ -1,0 +1,6 @@
+{
+  "name": "CollegeMate Assistant",
+  "description": "Intelligent college information and academic counseling chatbot covering Admissions, Courses, Fees, Internships, and Placements across 10 Andhra Pradesh and premier engineering universities, with downloadable Python Flask project bundle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

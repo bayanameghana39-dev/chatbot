@@ -1,0 +1,1014 @@
+{
+  "kl-university": {
+    "admissions": {
+      "academic_year": "2024-25 / 2025-26 Admission Cycle",
+      "summary": "Admissions to B.Tech programs at Koneru Lakshmaiah Education Foundation (KL University, Vaddeswaram) are conducted primarily through the university's own entrance test, KLEEE (KL Engineering Entrance Examination), alongside accepted national and state-level scores from JEE Main, JEE Advanced, and AP/TS EAPCET.",
+      "eligibility_criteria": "Candidates must have passed 10+2 (Intermediate or equivalent) from a recognized board with Physics, Chemistry, and Mathematics (PCM) as core subjects. General university norms require at least 60% aggregate marks in 10+2 and in PCM/PCB (for Biotechnology, Physics, Chemistry, and Biology/Mathematics are accepted). Applicants must also qualify in KLEEE or hold a valid rank/score in JEE Main, JEE Advanced, or AP/TS EAPCET.",
+      "entrance_exams": [
+        "KLEEE (KL Engineering Entrance Examination) – conducted by KL University across multiple phases in online/offline modes",
+        "JEE Main / JEE Advanced valid scores",
+        "AP EAPCET / TS EAMCET valid ranks",
+        "Uni-GAUGE / recognized merit scores (subject to annual university notification)"
+      ],
+      "admission_process_steps": [
+        "Register online through the KL University Admissions Portal and verify your email/mobile number.",
+        "Fill out the application form with academic details, preferred campus (Vaddeswaram Main Campus or Hyderabad campuses), and branch choices.",
+        "Pay the non-refundable online application fee (typically ₹1,000, subject to annual revision).",
+        "Select your exam slot and appear for KLEEE (or submit JEE Main / AP EAPCET scorecards).",
+        "Check merit rank publication and attend KL University's online or in-person counselling/seat allotment.",
+        "Pay the initial admission confirmation fee and upload original certificates for verification."
+      ],
+      "counselling_process": "After KLEEE results or national/state rank verification, shortlisted applicants participate in KL University's institutional counselling. Seat allotment is determined by merit rank, branch availability, and campus preference. Merit scholarship eligibility is evaluated simultaneously during seat confirmation.",
+      "required_documents": [
+        "10th Class / SSC Marksheet (for date of birth proof)",
+        "10+2 / Intermediate Marks Memo and Pass Certificate",
+        "KLEEE Admit Card & Rank Card (or JEE Main / EAPCET Rank Card)",
+        "Transfer Certificate (TC) and Conduct/Study Certificate",
+        "Migration Certificate (for non-AP/Telangana boards)",
+        "Aadhaar Card and recent passport-size photographs",
+        "Caste / Income certificate (only if applying for specific fee concessions)"
+      ],
+      "important_notes": "Admission through KLEEE is separate from APSCHE state EAPCET web counselling, though AP EAPCET ranks are also accepted under university merit norms. Exact phase dates and cutoffs are announced each year.",
+      "source_url": "https://www.kluniversity.in"
+    },
+    "courses": {
+      "academic_year": "2024-25 / 2025-26 Academic Catalog",
+      "summary": "KL University offers a wide range of 4-year B.Tech programs with honours/minor pathways, alongside M.Tech, MBA, MCA, BBA, B.Sc., B.Arch, Law, Pharmacy, and Ph.D. programs under a Choice Based Credit System (CBCS).",
+      "btech_branches": [
+        "Computer Science & Engineering (CSE)",
+        "Artificial Intelligence & Data Science (AI & DS)",
+        "Electronics & Communication Engineering (ECE)",
+        "Computer Science & Information Technology (CSIT)",
+        "Electrical & Electronics Engineering (EEE)",
+        "Mechanical Engineering (ME)",
+        "Civil Engineering (CE)",
+        "Biotechnology (BT)",
+        "Internet of Things (IoT)"
+      ],
+      "other_major_courses": [
+        "M.Tech (2 years) in CSE, VLSI, Embedded Systems, Structural Engineering, Thermal Engineering, etc.",
+        "MBA (2 years) and BBA (3/4 years)",
+        "MCA (2 years) and BCA (3 years)",
+        "B.Arch (5 years), B.Pharmacy (4 years), BBA-LLB / LLB",
+        "Ph.D. research programs across Engineering, Sciences, and Management"
+      ],
+      "course_duration": "B.Tech: 4 years (8 semesters); B.Tech Lateral Entry: 3 years; M.Tech/MBA/MCA: 2 years; B.Arch: 5 years.",
+      "specializations": "Within CSE and ECE, students can choose industry-aligned specialization tracks such as Artificial Intelligence & Machine Learning, Data Science & Big Data Analytics, Cyber Security & Blockchain, Cloud & Edge Computing, VLSI Design, Embedded Systems, Robotics, and Autonomous Vehicles.",
+      "academic_structure": "Uses a flexible Choice Based Credit System (CBCS) where students can earn Honours degrees (by completing extra domain credits) or Minors in complementary disciplines, along with mandatory Practice School / industry projects.",
+      "important_notes": "Specific specialization seat intake and availability of niche tracks can vary slightly each academic year depending on AICTE/UGC approvals.",
+      "source_url": "https://www.kluniversity.in"
+    },
+    "fees": {
+      "academic_year": "2024-25 / 2025-26 Fee Guidelines (Approximate)",
+      "summary": "At KL University, B.Tech tuition fees depend on the chosen branch and merit scholarship slab. For core computing branches like CSE at the Vaddeswaram campus, tuition is approximately ₹1,47,500 per semester (around ₹2,95,000 per year), while other branches may have slightly different slabs.",
+      "tuition_fees": "Approximate B.Tech tuition at Vaddeswaram campus (2024-25 reference): CSE and high-demand computing specializations are roughly ₹1,47,500 per semester (~₹2,95,000 per year, totaling ~₹11.8 Lakhs over 4 years before scholarships). Non-CSE core branches typically range lower (~₹2.2 Lakhs to ₹2.6 Lakhs per year depending on branch; exact branch-wise current-year fee should be confirmed during counselling).",
+      "other_fee_components": "Includes a one-time admission/registration fee (approx. ₹15,000 – ₹20,000, approximate range) plus semester examination fees and optional ERP/skill certification charges.",
+      "hostel_and_mess_fees": "Separate from tuition. Depending on AC vs. Non-AC and single/double/triple sharing accommodation, annual hostel and mess charges generally fall in an approximate range of ₹95,000 to ₹1,45,000+ per academic year (exact room-tier tariffs are published annually by the Hostel Office).",
+      "scholarships_and_concessions": "KL University runs an extensive merit scholarship scheme (reportedly drawn from a ₹100 Crore scholarship/concession pool) offering 10% to 100% tuition fee waivers based on KLEEE rank, JEE Main percentile, 10+2 marks, AP/TS EAPCET rank, and recognized national sports/cultural achievements. Continuation usually requires maintaining a prescribed CGPA (commonly 8.0 or above without backlogs).",
+      "payment_information": "Fees are collected semester-wise via the university ERP portal through net banking, UPI, credit/debit cards, or demand draft. Education loan documentation support is provided by the admissions office.",
+      "verification_status": "Approximate / Reference figures from 2024-25 disclosures. Exact current-year branch-wise tuition and hostel room tariffs vary by admission category and scholarship tier.",
+      "source_url": "https://www.kluniversity.in"
+    },
+    "internships": {
+      "academic_year": "2024-25 / 2025-26 Training Framework",
+      "summary": "KL University integrates internships directly into its curriculum through its Practice School and final-year industry immersion programs, giving B.Tech students structured exposure before graduation.",
+      "internship_opportunities": "Students across CSE, ECE, and core branches pursue summer internships (after 6th semester) and full-semester Practice School / final-year internships (7th/8th semester) in software engineering, cloud infrastructure, data analytics, VLSI design, and manufacturing.",
+      "internship_process": "The Industry Relations & Practice School office coordinates company shortlisting, resumes, and technical assessments. Students can also apply externally (e.g., AICTE internships, remote startups, or research fellowships) with departmental faculty mentor approval and credit mapping.",
+      "industry_connections": "KL University collaborates with technology and engineering organizations through Center of Excellence (CoE) labs and industry-sponsored tracks (such as Cisco, Microsoft, AWS Academy, Red Hat, and core engineering partners) that often convert project performers into interns.",
+      "training_and_skill_development": "Pre-internship skill tracks include Data Structures & Algorithms, competitive coding practice, full-stack development, cloud certification bootcamps, and communication/aptitude labs integrated into the regular timetable.",
+      "preparation_tips": "To secure internships at KL University, maintain a strong CGPA (7.5+ or 8.0+ for top product firms), complete 2–3 substantial GitHub projects by the end of 2nd year, earn at least one verified cloud or domain certification, and actively participate in campus coding hackathons.",
+      "source_url": "https://www.kluniversity.in"
+    },
+    "placements": {
+      "academic_year": "2024-25 Placement Highlights",
+      "summary": "KL University operates a dedicated Training & Placement Cell (Industrial Relations & Placements) that conducts large-scale campus recruitment drives with both IT service firms and high-paying product/technology companies.",
+      "placement_process": "Final-year placement drives begin around the 7th semester. Eligible students register on the campus placement portal, attend pre-placement talks, clear online aptitude and coding rounds, and complete technical plus HR interviews.",
+      "placement_training": "Mandatory Campus Recruitment Training (CRT) covers quantitative aptitude, logical reasoning, verbal ability, core technical subjects (OS, DBMS, CN, DSA), mock interviews, and company-specific test series.",
+      "verified_recruiters": [
+        "Amazon",
+        "Microsoft",
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "Accenture",
+        "Cognizant",
+        "Deloitte",
+        "Capgemini",
+        "Pega Systems"
+      ],
+      "placement_statistics": "For the 2024-25 cycle, institutional reports highlight top/marquee international and domestic packages reaching approximately ₹55 LPA to ₹81 LPA (select super-dream offers), while typical average/median packages across engineering cohorts range around ₹7.5 LPA to ₹9.5 LPA (note: exact current-batch audited NIRF median figures vary by branch and graduating year).",
+      "career_development_services": "Includes resume clinics, alumni mentorship, higher-studies guidance (GATE/GRE/GMAT), entrepreneurship cell incubation (KL-TBI), and global certification pathways.",
+      "verification_status": "Highest and average range figures reflect 2024-25 institutional disclosures; specific branch-wise placement percentages depend on eligibility criteria (CGPA/no active backlogs) and annual hiring cycles.",
+      "source_url": "https://www.kluniversity.in"
+    }
+  },
+  "iit-tirupati": {
+    "admissions": {
+      "academic_year": "2024-25 / 2025-26 Admission Cycle",
+      "summary": "B.Tech admissions at Indian Institute of Technology Tirupati (IIT Tirupati) are strictly centralized and merit-based through JEE Advanced, followed by JoSAA (Joint Seat Allocation Authority) counselling.",
+      "eligibility_criteria": "Candidates must first qualify JEE Main (top 2,50,000 candidates across categories), then qualify JEE Advanced, and satisfy the 10+2 Class 12 board performance criteria prescribed by JoSAA/IIT Council (typically minimum 75% aggregate marks in Class 12 for General/OBC-NCL/EWS and 65% for SC/ST/PwD, or being in the top 20 percentile of the respective board).",
+      "entrance_exams": [
+        "JEE Main (qualifying stage for JEE Advanced)",
+        "JEE Advanced (sole entrance test for IIT B.Tech admission)",
+        "GATE / JAM / UGC-NET (for M.Tech, M.Sc., and Ph.D. programs)"
+      ],
+      "admission_process_steps": [
+        "Appear for and qualify JEE Main to become eligible for JEE Advanced.",
+        "Register for and clear JEE Advanced with a valid All India Rank (CRL / Category Rank).",
+        "Register on the JoSAA online portal after JEE Advanced results are declared.",
+        "Fill and lock branch preferences including IIT Tirupati B.Tech programs in priority order.",
+        "Participate in JoSAA seat allotment rounds (Freeze / Float / Slide options), pay the seat acceptance fee, and upload documents for online verification.",
+        "Report to the IIT Tirupati permanent campus (Yerpedu) for physical document verification and registration."
+      ],
+      "counselling_process": "All seats (around 310+ annual B.Tech intake across branches) are allocated strictly through JoSAA multi-round centralized counselling following Government of India reservation norms (GEN-EWS, OBC-NCL, SC, ST, PwD, and Female Supernumerary seats). There is no management quota or direct institutional admission for B.Tech.",
+      "required_documents": [
+        "JoSAA Provisional Seat Allotment Letter & JEE Advanced Admit Card / Rank Card",
+        "Class 10 Board Certificate (Date of Birth proof)",
+        "Class 12 Marks Statement and Passing Certificate",
+        "Category Certificate (OBC-NCL / EWS / SC / ST in prescribed JoSAA format, issued within valid financial year where applicable)",
+        "PwD Certificate (if applicable)",
+        "Medical Fitness Certificate in JoSAA format",
+        "Passport-size photographs and Aadhaar/Government Photo ID"
+      ],
+      "important_notes": "Cutoffs (opening and closing ranks) vary each round and year. IIT Tirupati also accepts GATE (via COAP) for M.Tech and JAM (via JOAPS) for M.Sc.",
+      "source_url": "https://www.iittp.ac.in"
+    },
+    "courses": {
+      "academic_year": "2024-25 / 2025-26 Academic Programs",
+      "summary": "IIT Tirupati offers 4-year B.Tech degrees across six core and interdisciplinary engineering disciplines, along with Dual Degree / M.Tech, M.Sc., M.P.P., and Ph.D. programs.",
+      "btech_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Electrical Engineering (EE)",
+        "Mechanical Engineering (ME)",
+        "Chemical Engineering (ChE)",
+        "Civil Engineering (CE)",
+        "Engineering Physics"
+      ],
+      "other_major_courses": [
+        "M.Tech (2 years) in Computer Science & Engineering, Signal Processing & Communications, Microelectronics & VLSI, Design & Manufacturing, Thermal & Fluid Engineering, Geotechnical/Structural/Transportation Engineering, Environmental & Water Resources",
+        "M.Sc. (2 years) in Mathematics & Statistics, Physics, Chemistry",
+        "Master of Public Policy (M.P.P.)",
+        "M.S. (by Research) and Ph.D. programs across Engineering, Sciences, and Humanities & Social Sciences"
+      ],
+      "course_duration": "B.Tech: 4 years (8 semesters); M.Tech / M.Sc.: 2 years; Ph.D.: typically 4–5 years.",
+      "specializations": "B.Tech students can pursue Minor degrees or Departmental Honours through flexible elective baskets in areas such as Artificial Intelligence & Machine Learning, Data Science, VLSI & Embedded Systems, Sustainable Infrastructure, and Computational Mechanics.",
+      "academic_structure": "Follows the credit-based IIT curriculum emphasizing foundational sciences in Year 1, core departmental coursework in Years 2–3, mandatory summer internship/research project, and an open-elective plus B.Tech Project (BTP) structure in Year 4.",
+      "important_notes": "Branch change policies after the first year are governed by IIT Tirupati Senate rules and seat availability; check current academic regulations for any updates.",
+      "source_url": "https://www.iittp.ac.in"
+    },
+    "fees": {
+      "academic_year": "2024-25 / 2025-26 Fee Structure & Remissions",
+      "summary": "As a centrally funded IIT, IIT Tirupati charges ₹2,00,000 per year in B.Tech tuition (₹1,00,000 per semester) for general-category students above the income threshold, with full or partial statutory fee waivers based on category and family income.",
+      "tuition_fees": "B.Tech Tuition Fee: ₹1,00,000 per semester (₹2,00,000 per academic year) for unreserved/OBC-NCL students with annual family income above ₹5 Lakhs.",
+      "other_fee_components": "Institute/Examination/Registration/Gymkhana/Medical/Student Activity charges add approximately ₹15,000 to ₹25,000 per year, plus a one-time refundable caution deposit and admission fee at entry.",
+      "hostel_and_mess_fees": "IIT Tirupati is a residential campus at Yerpedu. Combined hostel seat rent, establishment charges, and mess advance typically range around ₹40,000 to ₹55,000 per year (subject to periodic revision by the Hostel Affairs Council and mess vendor contracts).",
+      "scholarships_and_concessions": "Government of India / IIT Council Fee Remissions: (1) 100% tuition fee waiver for SC, ST, and PwD students regardless of income; (2) 100% tuition fee waiver for Gen/EWS/OBC-NCL students with annual parental income below ₹1,00,000; (3) 2/3rd tuition fee remission for Gen/EWS/OBC-NCL students with parental income between ₹1,00,000 and ₹5,00,000. Merit-cum-Means (MCM) and NSP scholarships are also applicable.",
+      "payment_information": "Semester fees are paid online through the IIT Tirupati academic portal/SBI Collect prior to semester registration. Interest-free/low-interest education loans (e.g., SBI Scholar Loan) are widely available for IIT admits.",
+      "verification_status": "Tuition figure (₹1,00,000/semester) and GoI remission slabs are verified institutional norms; minor amenity and mess charges are revised periodically.",
+      "source_url": "https://www.iittp.ac.in"
+    },
+    "internships": {
+      "academic_year": "2024-25 / 2025-26 CDC Internship Ecosystem",
+      "summary": "Internships at IIT Tirupati are coordinated by the Career Development Centre (CDC) and are strongly supported by both corporate R&D drives and funded faculty research projects.",
+      "internship_opportunities": "B.Tech students typically undertake a mandatory 8-to-10-week summer internship after their 6th semester (3rd year). Opportunities span software engineering, quantitative/data roles, semiconductor/VLSI design, core mechanical/chemical R&D, and academic research internships at IITs or foreign universities (such as MITACS/DAAD).",
+      "internship_process": "The CDC conducts an organized campus internship season starting around August–October of the 3rd year. Companies register on the CDC portal, host pre-internship talks, conduct online coding/technical screening tests, and interview shortlisted students. Pre-Placement Offers (PPOs) frequently convert from high-performing summer interns.",
+      "industry_connections": "Strong industry engagement with technology, semiconductor, and core engineering recruiters including MathWorks, Samsung, Amazon, Microsoft, Texas Instruments, L&T, and research labs.",
+      "training_and_skill_development": "Student technical clubs (CodeChef/coding chapters, Robotics, SAE, IEEE) alongside CDC resume workshops, alumni mock interviews, and laboratory research assistantships help students build strong portfolios.",
+      "preparation_tips": "Start DSA and competitive programming in the 2nd year, build a solid foundation in core subjects (OS/DBMS for CSE; Analog/Digital/VLSI for EE; Thermodynamics/CAD for ME), and consider working under an IIT Tirupati professor during the 2nd-year summer to gain research depth.",
+      "source_url": "https://cdc.iittp.ac.in"
+    },
+    "placements": {
+      "academic_year": "2023-24 / 2024-25 CDC & NIRF Trends",
+      "summary": "Placements at IIT Tirupati are managed by the Career Development Centre (CDC). Outcomes combine strong median packages, high CSE/EE compensation, and a notable proportion of graduates proceeding to top global or Indian postgraduate programs.",
+      "placement_process": "Campus recruitment takes place in phases beginning in December (Phase 1) and continuing through the spring semester (Phase 2). Students register with the CDC, submit verified resumes, clear online assessments, and attend interviews. PPOs from 3rd-year summer internships form an important share of early offers.",
+      "placement_training": "The CDC provides structured resume reviews, peer-alumni mock interviews, domain prep sessions, and soft-skills/communication coaching ahead of Phase 1.",
+      "verified_recruiters": [
+        "Amazon",
+        "Microsoft",
+        "Samsung",
+        "MathWorks",
+        "L&T",
+        "Cognizant",
+        "TCS Research & Innovation",
+        "Public Sector / Core Engineering Organizations"
+      ],
+      "placement_statistics": "Based on recent NIRF and CDC placement trends (2023-24 / 2024-25 cycle): the B.Tech median package has scaled up to approximately ₹15 LPA (recovering from ~₹11 LPA in an earlier dip year). Roughly 55% to 60%+ of the graduating UG cohort secure direct CDC campus placements while ~20% to 25%+ opt for higher studies (M.Tech/MS/PhD), putting combined placement + higher education outcomes around 85%–90%. CSE and EE consistently record the strongest average packages (CSE averages have reached ~₹22–23 LPA in strong cycles; exact current-year audited branch statistics are published annually on cdc.iittp.ac.in).",
+      "career_development_services": "Comprehensive Career Development Centre (CDC) advising for corporate roles, GATE/GRE/CAT higher-studies guidance, and incubation support for student startups.",
+      "verification_status": "Grounded in published NIRF/CDC trend disclosures; exact current-year branch-wise CTC averages and highest packages fluctuate annually with hiring markets.",
+      "source_url": "https://cdc.iittp.ac.in"
+    }
+  },
+  "vignan-university": {
+    "admissions": {
+      "academic_year": "2024-25 / 2025-26 Admission Cycle",
+      "summary": "Vignan's Foundation for Science, Technology and Research (VFSTR / Vignan University, Vadlamudi) admits B.Tech students through its university entrance test V-SAT, as well as valid JEE Main, JEE Advanced, and AP/TS EAPCET ranks.",
+      "eligibility_criteria": "Applicants must pass 10+2 (Intermediate or equivalent) with Physics, Chemistry, and Mathematics (or Biology for Biotechnology/Food Tech/Bioinformatics) with a minimum of 60% aggregate marks (relaxations may apply per statutory norms), and qualify in V-SAT, JEE Main, JEE Advanced, or AP/TS EAPCET.",
+      "entrance_exams": [
+        "V-SAT (Vignan's Scholastic Aptitude Test) – online computer-based university entrance exam",
+        "JEE Main / JEE Advanced",
+        "AP EAPCET / TS EAMCET",
+        "Merit-based consideration on 10+2 marks where applicable per annual admission policy"
+      ],
+      "admission_process_steps": [
+        "Apply online via the official Vignan University admissions portal (vignan.ac.in) or designated admission centres.",
+        "Pay the application fee and book your V-SAT exam slot (or upload JEE / EAPCET score details).",
+        "Appear for V-SAT (computer-based objective test covering Physics, Chemistry, Mathematics/Biology, and English/Aptitude).",
+        "Receive rank/merit intimation and scholarship slab eligibility.",
+        "Participate in Vignan counselling, select your B.Tech specialization, verify documents, and pay the initial tuition fee."
+      ],
+      "counselling_process": "Institutional counselling is conducted on campus and online based on V-SAT, JEE, and EAPCET merit lists. Merit scholarships (up to 75% tuition waiver) are allotted at the time of admission on a first-come/merit-list basis covering roughly 25% of seats.",
+      "required_documents": [
+        "10th Class Marks Memo",
+        "10+2 / Intermediate Marks Memo and Pass Certificate",
+        "V-SAT / JEE Main / EAPCET Rank Card & Hall Ticket",
+        "Transfer Certificate (TC) & Conduct Certificate",
+        "Aadhaar Card and Passport-size photographs",
+        "Caste / Migration Certificate (if applicable)"
+      ],
+      "important_notes": "Admission is managed directly by VFSTR Deemed University rather than exclusively through APSCHE convener counselling.",
+      "source_url": "https://www.vignan.ac.in"
+    },
+    "courses": {
+      "academic_year": "2024-25 / 2025-26 Academic Catalog",
+      "summary": "Vignan University offers 4-year B.Tech degrees across computing, electronics, mechanical/civil, and specialized bio/agri engineering streams, along with M.Tech, MBA, MCA, BBA, B.Sc., B.Pharmacy, Law, and Ph.D. programs.",
+      "btech_branches": [
+        "Computer Science & Engineering (CSE)",
+        "CSE – Artificial Intelligence & Machine Learning (AI & ML)",
+        "CSE – Data Science",
+        "CSE – Cyber Security",
+        "Information Technology (IT)",
+        "Electronics & Communication Engineering (ECE)",
+        "Electrical & Electronics Engineering (EEE)",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Chemical Engineering",
+        "Biotechnology & Bioinformatics",
+        "Agricultural Engineering & Food Technology",
+        "Textile Technology / Biomedical Engineering"
+      ],
+      "other_major_courses": [
+        "M.Tech (2 years) across CSE, VLSI, Embedded Systems, Power Electronics, Structural Engineering, Biotechnology",
+        "MBA (2 years) & BBA (3/4 years)",
+        "MCA (2 years) & BCA (3 years)",
+        "B.Pharmacy, Pharm.D, B.Sc. (Hons) Agriculture, Law (BA/BBA LLB), Ph.D. programs"
+      ],
+      "course_duration": "B.Tech: 4 years (8 semesters); Lateral Entry: 3 years; M.Tech/MBA/MCA: 2 years.",
+      "specializations": "Strong emphasis on AI & ML, Data Science, Cyber Security, IoT, Robotics, VLSI, Food Processing, and Agricultural Tech, with options for minor specializations and honours credits.",
+      "academic_structure": "Outcome-Based Education (OBE) curriculum with continuous internal assessment, semester-end exams, project-based learning from early semesters, and dedicated foreign-language/soft-skill electives.",
+      "important_notes": "Program availability and intake capacities for niche branches are confirmed each academic year in the official VFSTR prospectus.",
+      "source_url": "https://www.vignan.ac.in"
+    },
+    "fees": {
+      "academic_year": "2024-25 / 2025-26 Fee Structure (Approximate)",
+      "summary": "Tuition fees at Vignan University are tiered by B.Tech branch category, with total 4-year tuition spanning approximately ₹5.0 Lakhs for core/traditional branches up to ₹11.4–₹12.0 Lakhs for CSE and emerging tech specializations (before merit scholarships).",
+      "tuition_fees": "Approximate 4-year total B.Tech tuition (2024-25 reference): High-demand computing streams (CSE, AI & ML, Data Science, Cyber Security, IT, IoT) range around ₹11.40 Lakhs to ₹12.00 Lakhs total (~₹2.80–₹3.00 Lakhs per year). Core engineering branches (Mechanical, Civil, EEE, Chemical, Agricultural, Textile) start lower, typically around ₹5.00 Lakhs to ₹8.00 Lakhs total depending on branch and admission slab.",
+      "other_fee_components": "One-time admission/registration fee (~₹10,000–₹20,000 approximate) plus per-semester examination fees.",
+      "hostel_and_mess_fees": "On-campus residential hostels offer AC and Non-AC options with mess facilities. Approximate annual hostel and mess charges range around ₹90,000 to ₹1,30,000 per year depending on room type (exact current tariffs should be checked with the Hostel Office).",
+      "scholarships_and_concessions": "Merit scholarships of 25%, 50%, and 75% tuition fee waivers are awarded to high-ranking V-SAT, JEE Main, and AP/TS EAPCET qualifiers (covering around 25% of total seats per program). Continuation in subsequent years requires maintaining minimum CGPA/attendance criteria (typically >= 7.0 CGPA with no backlogs).",
+      "payment_information": "Tuition can be paid semester-wise or annually through the Vignan student portal via online payment gateways, bank challan, or demand draft.",
+      "verification_status": "Approximate range based on 2024-25 fee disclosures; exact branch-wise fees and category slabs are finalized in the annual admission offer letter.",
+      "source_url": "https://www.vignan.ac.in"
+    },
+    "internships": {
+      "academic_year": "2024-25 / 2025-26 Internship & Skill Framework",
+      "summary": "Vignan University mandates industry/research internships during the B.Tech program and partners with IT, core engineering, and agri-biotech organizations to facilitate student training.",
+      "internship_opportunities": "Students undertake short-term summer internships (4–8 weeks after 2nd/3rd year) and long-term 8th-semester internships in software development, data analytics, embedded systems, civil/mechanical design, and food/biotech processing.",
+      "internship_process": "The Training & Placement Cell and departmental internship coordinators circulate corporate internship openings, facilitate AICTE EduSkills virtual/industry cohorts, and verify internship completion reports for academic credit.",
+      "industry_connections": "Collaborations with companies like TCS, Efftronics, Veda IIT, Infosys (Springboard), Cisco Networking Academy, and agri/food-tech institutes provide project mentoring and internship pathways.",
+      "training_and_skill_development": "Dedicated technical training modules begin from Year 2, covering C/Python/Java programming, DSA, problem-solving on coding platforms, communication skills, and GATE/aptitude coaching.",
+      "preparation_tips": "Complete at least 1–2 guided mini-projects by 5th semester, build active HackerRank/LeetCode profiles for IT roles or CAD/VLSI lab projects for core roles, and register early with the department's placement coordinator.",
+      "source_url": "https://www.vignan.ac.in"
+    },
+    "placements": {
+      "academic_year": "2024-25 Placement Overview",
+      "summary": "Vignan University reports steady placement outcomes (historically around 85% placement rate for eligible/registered students) supported by structured Campus Recruitment Training and diverse IT and core recruiters.",
+      "placement_process": "Campus recruitment begins in the 7th semester. Eligible students (meeting CGPA and backlog rules) register on the placement portal, attend company presentations, pass online aptitude/coding tests, and appear for technical and HR rounds.",
+      "placement_training": "In-house and partner-led training covers aptitude, verbal/soft skills, full-stack/coding bootcamps, domain mock interviews, and group discussion readiness.",
+      "verified_recruiters": [
+        "Accenture",
+        "TCS",
+        "Cognizant",
+        "IBM",
+        "Amazon",
+        "Deloitte",
+        "HCL",
+        "Efftronics",
+        "ITC",
+        "Veda IIT"
+      ],
+      "placement_statistics": "Based on 2024-25 institutional disclosures: the reported placement rate is around 85% for eligible candidates, with top/highest offers reaching up to ₹45 LPA in peak cycles and typical average packages ranging between ₹4.0 LPA and ₹5.5 LPA depending on branch and market cycle.",
+      "career_development_services": "Includes dedicated GATE/GRE/IELTS coaching support, entrepreneurship development cell (EDC), and alumni career interaction sessions.",
+      "verification_status": "Highest and average figures reflect published institutional summaries; exact current-year branch-wise median figures should be verified via Vignan's annual NIRF/placement report.",
+      "source_url": "https://www.vignan.ac.in"
+    }
+  },
+  "andhra-university-coe": {
+    "admissions": {
+      "academic_year": "2024-25 / 2025-26 Admission Cycle",
+      "summary": "Andhra University College of Engineering (AUCE), Visakhapatnam admits B.Tech students primarily through the Andhra Pradesh Engineering, Agriculture and Pharmacy Common Entrance Test (AP EAPCET) conducted by APSCHE, alongside self-finance/NRI category seats as per university norms.",
+      "eligibility_criteria": "Candidates must have passed 10+2 (Intermediate) with Physics, Chemistry, and Mathematics with at least 45% aggregate marks (40% for reserved categories) and qualify with a valid rank in AP EAPCET. Lateral entry diploma holders enter the 2nd year through AP ECET.",
+      "entrance_exams": [
+        "AP EAPCET (formerly AP EAMCET) – primary exam for 4-year B.Tech Convener Quota",
+        "AP ECET – for Diploma Lateral Entry into 2nd year B.Tech",
+        "GATE / AP PGECET – for M.Tech admissions",
+        "NATA / JEE Main Paper 2 – for B.Arch"
+      ],
+      "admission_process_steps": [
+        "Appear for AP EAPCET conducted by JNTUK/APSCHE on behalf of the Government of Andhra Pradesh.",
+        "Register for APSCHE AP EAPCET centralized online web counselling and pay the counselling processing fee.",
+        "Complete online or helpline-centre certificate verification.",
+        "Exercise web options selecting AUCE Visakhapatnam (College Code: AUCE / AUEP for self-finance) and preferred B.Tech branches.",
+        "Download the provisional seat allotment order after seat allocation rounds.",
+        "Self-report online and physically report at AUCE Visakhapatnam with original certificates for admission confirmation."
+      ],
+      "counselling_process": "100% of regular state-quota seats are filled transparently via APSCHE web counselling using merit rank, reservation categories (OC, BC, SC, ST, EWS), and Andhra University (AU) local area priority rules. Separate notifications are issued by Andhra University Directorate of Admissions for Self-Finance / International / Sponsored seats where applicable.",
+      "required_documents": [
+        "AP EAPCET Hall Ticket & Rank Card",
+        "APSCHE Provisional Seat Allotment Letter",
+        "10th Class / SSC Marks Memo",
+        "10+2 / Intermediate Marks Memo and Pass Certificate",
+        "Study Certificates from Class 6 to Intermediate (for local status verification)",
+        "Transfer Certificate (TC)",
+        "Caste / EWS / Income Certificate (if claiming reservation or state fee reimbursement)",
+        "Aadhaar Card and passport-size photographs"
+      ],
+      "important_notes": "Closing ranks for CSE and ECE at AUCE are highly competitive under AP EAPCET. Note the fee distinction between Regular (Convener) and Self-Finance seats when exercising web options.",
+      "source_url": "https://www.andhrauniversity.edu.in"
+    },
+    "courses": {
+      "academic_year": "2024-25 / 2025-26 Academic Catalog",
+      "summary": "AUCE Visakhapatnam offers 4-year B.Tech degrees across both traditional core engineering and modern computing/electronics fields, as well as B.Arch, Dual-Degree (B.Tech + M.Tech), M.Tech, MCA, and Ph.D. programs.",
+      "btech_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Electronics and Communication Engineering (ECE)",
+        "Electrical and Electronics Engineering (EEE)",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Chemical Engineering",
+        "Biotechnology",
+        "Instrumentation Engineering (Instrument Technology)",
+        "Metallurgical Engineering",
+        "Information Technology (IT) / Geo-Engineering / Naval Architecture & Marine Engineering (availability varies by regular vs. self-finance track)"
+      ],
+      "other_major_courses": [
+        "B.Tech + M.Tech Integrated Dual Degree (5/6-year tracks in select specializations)",
+        "B.Arch (5 years)",
+        "M.Tech (2 years) across 20+ specializations",
+        "MCA (2 years) and Ph.D. programs across all engineering departments"
+      ],
+      "course_duration": "B.Tech: 4 years (8 semesters); B.Arch: 5 years; M.Tech/MCA: 2 years.",
+      "specializations": "Students can pursue electives in AI/Data Science, VLSI & Embedded Systems, Power Systems, Process Control, Marine/Naval Structures, and Environmental Engineering depending on department offerings.",
+      "academic_structure": "As an autonomous university college, AUCE frames its own AICTE-aligned CBCS syllabus, conducts internal/semester evaluations, and awards Andhra University degrees directly.",
+      "important_notes": "Exact availability of regular vs. self-finance seats in specific branches (e.g., Naval Architecture or Dual Degree) is notified annually in the APSCHE EAPCET seat matrix.",
+      "source_url": "https://www.andhrauniversity.edu.in"
+    },
+    "fees": {
+      "academic_year": "2024-25 / 2025-26 Fee Structure",
+      "summary": "AUCE has one of the most affordable tuition structures in Andhra Pradesh for regular Convener Quota seats (approx. ₹45,000–₹50,000 per year), while Self-Finance seats carry higher fees (approx. ₹1.5–₹2.0+ Lakhs per year depending on branch).",
+      "tuition_fees": "Regular Convener Quota (AP EAPCET): approximately ₹45,000 to ₹50,000 per year (subject to AP government/HERMC fee orders). Self-Finance / Special Category seats: significantly higher, roughly ₹1,50,000 to ₹2,00,000+ per year depending on the branch (such as CSE).",
+      "other_fee_components": "Nominal university registration, library, lab, and semester examination fees (~₹3,000 to ₹8,000 per year, approximate).",
+      "hostel_and_mess_fees": "Separate campus hostels are operated for AUCE students. Government-subsidized university hostel room rent plus dividing mess bill typically totals around ₹30,000 to ₹50,000 per year (approximate, depending on monthly mess charges).",
+      "scholarships_and_concessions": "Eligible students admitted under the AP EAPCET Convener Quota can avail Andhra Pradesh state tuition fee reimbursement and hostel maintenance support (e.g., Jagananna Vidya Deevena / Post-Matric Scholarships via Jnanabhumi) subject to income and attendance norms. Note: Self-finance seats generally have restricted or different reimbursement eligibility.",
+      "payment_information": "Annual tuition is paid at admission/registration via the Andhra University fee portal or designated bank challan.",
+      "verification_status": "Verified public fee structure ranges for regular vs. self-finance tracks; exact current-year APSCHE notified fees apply at seat allotment.",
+      "source_url": "https://www.andhrauniversity.edu.in"
+    },
+    "internships": {
+      "academic_year": "2024-25 / 2025-26 APSCHE Internship Framework",
+      "summary": "Being located in Visakhapatnam's major industrial and port hub, AUCE students benefit from mandatory APSCHE semester/summer internships in PSUs, naval/shipbuilding units, steel/refinery plants, and Visakhapatnam IT parks.",
+      "internship_opportunities": "Core engineering students frequently intern at Visakhapatnam Steel Plant (RINL), Hindustan Shipyard Limited (HSL), HPCL Visakh Refinery, BHEL, NTPC Simhadri, and DRDO/NSTL labs. CSE/ECE/IT students intern with Visakhapatnam IT SEZ firms, startups, and national software companies.",
+      "internship_process": "Under APSCHE's mandatory internship curriculum, students complete summer internships and a full-semester internship in their final year. The AUCE Placement & Training Cell issues official recommendation/NOC letters, while department faculty evaluate internship reports and viva-voce.",
+      "industry_connections": "Strong public-sector and alumni ties with Visakhapatnam port, naval, chemical, steel, and software ecosystems.",
+      "training_and_skill_development": "Departments and student chapters (IEEE, IETE, SAE, CSI) host coding workshops, GATE preparation groups, and technical symposiums alongside university innovation incubation (a-hub).",
+      "preparation_tips": "Leverage AUCE's Visakhapatnam location early—apply for PSU industrial training slots 2–3 months before summer breaks, build coding/web projects if targeting IT firms, and connect with AUCE alumni working in target industries.",
+      "source_url": "https://www.andhrauniversity.edu.in"
+    },
+    "placements": {
+      "academic_year": "2023-24 / 2024-25 Placement Overview",
+      "summary": "AUCE Visakhapatnam's central placement cell coordinates drives across software, consulting, and core engineering sectors, offering strong ROI relative to its low public-university tuition.",
+      "placement_process": "Final-year students register with the AUCE Training & Placement Cell, attend pre-placement talks, complete online aptitude/coding evaluations, and participate in on-campus or pooled interviews.",
+      "placement_training": "Includes aptitude workshops, coding practice sessions, group discussion coaching, and alumni-led mock interviews, alongside strong peer culture for GATE and UPSC/IES preparation.",
+      "verified_recruiters": [
+        "Amazon",
+        "Microsoft",
+        "Infosys",
+        "TCS",
+        "Wipro",
+        "Accenture",
+        "IBM",
+        "Larsen & Toubro (L&T)",
+        "Core Manufacturing & PSU Recruiters"
+      ],
+      "placement_statistics": "According to recent institutional and NIRF-linked disclosures (2023-24 / 2024-25 reference): UG engineering median packages historically range around ₹4.5 LPA to ₹7.5 LPA depending on the branch and cohort, with peak individual offers in CSE/ECE scaling upwards of ₹20+ LPA in strong seasons. Exact branch-wise placement percentages vary between circuital (CSE/ECE) and core branches.",
+      "career_development_services": "Career counselling, GATE/higher-studies mentorship, and startup support via Andhra University's incubation centre (a-hub).",
+      "verification_status": "Grounded in published NIRF/institutional trends; exact current-batch audited figures are released periodically by the AUCE Placement Cell.",
+      "source_url": "https://www.andhrauniversity.edu.in"
+    }
+  },
+  "gitam-university": {
+    "admissions": {
+      "academic_year": "2024-25 / 2025-26 Admission Cycle",
+      "summary": "GITAM (Deemed to be University), Visakhapatnam conducts B.Tech admissions through the GITAM Admission Test (GAT), as well as accepted scores from JEE Main, AP EAPCET, and TS EAMCET.",
+      "eligibility_criteria": "Candidates must pass 10+2 (or equivalent) from a recognized board with a minimum of 60% aggregate marks (55% for CBSE/ICSE in select cases per current prospectus) in Physics, Chemistry, and Mathematics (PCM), or Physics, Chemistry, and Biology/Biotechnology for B.Tech Biotechnology.",
+      "entrance_exams": [
+        "GAT (GITAM Admission Test) – online proctored/centre-based entrance test conducted in multiple phases",
+        "JEE Main valid score / percentile",
+        "AP EAPCET / TS EAMCET valid rank",
+        "SAT scores (accepted for select categories)"
+      ],
+      "admission_process_steps": [
+        "Register online at apply.gitam.edu using your email and mobile number.",
+        "Fill out the application form, select your preferred campus (Visakhapatnam, Hyderabad, or Bengaluru) and B.Tech branch.",
+        "Pay the non-refundable GAT application fee (typically ₹1,200, subject to annual update).",
+        "Book your GAT exam slot (or submit JEE Main / EAPCET scorecards) and attend the personal interview / counselling round if scheduled.",
+        "Review your provisional admission & scholarship offer letter.",
+        "Pay the initial seat confirmation fee and submit original academic documents for verification."
+      ],
+      "counselling_process": "After each GAT phase, GITAM conducts online/campus counselling to allot branches and simultaneously assign merit scholarship percentages (15% to 100%) based on GAT score or national/state rank.",
+      "required_documents": [
+        "Class 10 & Class 12 Marks Statements / Pass Certificates",
+        "GAT Admit Card & Score Card (or JEE Main / EAPCET Rank Card)",
+        "Transfer Certificate (TC) & Conduct Certificate",
+        "Migration Certificate (for students from outside AP/Telangana boards)",
+        "Aadhaar Card / Passport and passport-size photographs"
+      ],
+      "important_notes": "Applying in earlier GAT phases generally gives higher availability of top merit scholarships and preferred CSE specializations.",
+      "source_url": "https://www.gitam.edu"
+    },
+    "courses": {
+      "academic_year": "2024-25 / 2025-26 Academic Catalog",
+      "summary": "GITAM School of Technology (Visakhapatnam) offers 4-year B.Tech programs with flexible minor options, alongside M.Tech, B.Arch, BBA, MBA, B.Sc., Pharmacy, Law, Medical/Allied Health, and Ph.D. programs.",
+      "btech_branches": [
+        "Computer Science and Engineering (CSE)",
+        "CSE (Artificial Intelligence & Machine Learning)",
+        "CSE (Data Science)",
+        "CSE (Cyber Security)",
+        "CSE (IoT)",
+        "Electronics and Communication Engineering (ECE)",
+        "Electrical and Computer Engineering",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Aerospace Engineering / Robotics (check annual campus availability)",
+        "Biotechnology / Biomedical Engineering"
+      ],
+      "other_major_courses": [
+        "M.Tech (2 years) in CSE, Data Science, VLSI Design, Structural Engineering, Manufacturing, etc.",
+        "MBA, BBA, B.Com, BCA, MCA",
+        "B.Arch (5 years), B.Pharm / M.Pharm, LLB, B.Sc. & M.Sc. programs, Ph.D."
+      ],
+      "course_duration": "B.Tech: 4 years (8 semesters); M.Tech/MBA/MCA: 2 years; B.Arch: 5 years.",
+      "specializations": "CSE offers dedicated tracks in AI & ML, Data Science, Cyber Security, Cloud Computing, and IoT. Students can also combine engineering majors with Business, Liberal Arts, or Design minors under GITAM's flexible curriculum.",
+      "academic_structure": "Follows a Choice-Based Credit System with continuous evaluation, interdisciplinary electives, project-based learning, and dedicated career-readiness credits through GCGC.",
+      "important_notes": "Certain specialized B.Tech streams (e.g., Aerospace) may be offered at specific GITAM campuses (Visakhapatnam vs. Hyderabad/Bengaluru); verify campus-wise availability in the annual brochure.",
+      "source_url": "https://www.gitam.edu"
+    },
+    "fees": {
+      "academic_year": "2024-25 / 2025-26 Fee Structure (Visakhapatnam)",
+      "summary": "B.Tech tuition at GITAM Visakhapatnam varies significantly by specialization—ranging from roughly ₹1,00,700 per semester for traditional branches up to ₹2,04,200 per semester for CSE and its specializations, offset by extensive 15%–100% merit scholarships.",
+      "tuition_fees": "2024-25 reference tuition (Visakhapatnam Campus): CSE & CSE specializations (AI/ML, Data Science, Cyber Security) are approx. ₹2,04,200 per semester (~₹4,08,400 per year, ~₹15–16 Lakhs for 4 years before scholarships). Allied/Core branches like ECE, Biotechnology, Biomedical, Robotics are approx. ₹1,54,700 per semester (~₹3,09,400/year). Traditional branches like Civil, Mechanical, Electrical & Computer Engineering are approx. ₹1,00,700 per semester (~₹2,01,400/year).",
+      "other_fee_components": "Includes a one-time admission/caution deposit and semester examination fees (approximate, confirmed in offer letter).",
+      "hostel_and_mess_fees": "Charged separately based on AC / Non-AC and occupancy type. Approximate annual hostel and mess charges at GITAM Visakhapatnam typically range from ₹1,05,000 to ₹1,65,000+ per year (exact current room rates are published by GITAM Hostels).",
+      "scholarships_and_concessions": "GITAM provides merit scholarships ranging from 15%, 25%, 40%, 60%, 75%, up to 100% tuition fee waivers based on GAT scores, JEE Main percentile, AP/TS EAPCET ranks, or SAT scores. Need-based financial assistance and employee/sibling/sports concessions are also available. Continuation requires maintaining a prescribed CGPA (usually 8.0+ for higher slabs).",
+      "payment_information": "Fees are paid semester-wise via the G-Learn / GITAM student portal using net banking, cards, UPI, or education loan disbursements.",
+      "verification_status": "Verified against 2024-25 Visakhapatnam fee bands; exact current-year annual fee revisions apply per admission cycle.",
+      "source_url": "https://www.gitam.edu"
+    },
+    "internships": {
+      "academic_year": "2024-25 / 2025-26 GCGC Internship Ecosystem",
+      "summary": "GITAM's Career Guidance Centre (GCGC) actively facilitates summer and final-semester internships for CSE and core engineering students through corporate partnerships, CoE labs, and structured industry projects.",
+      "internship_opportunities": "For CSE and tech students, opportunities cover software engineering, full-stack web/mobile development, cloud engineering, data science/ML, and cybersecurity internships. Core students (ECE/Mech/Civil/Aerospace) access internships in aerospace manufacturing, embedded systems, automation, and infrastructure firms in Visakhapatnam, Hyderabad, and Bengaluru.",
+      "internship_process": "GCGC coordinates corporate internship drives starting in the 5th/6th semester, maintains a centralized internship portal, supports AICTE/Eduskills virtual & live internships, and assigns faculty mentors to evaluate industry project credits.",
+      "industry_connections": "Collaborates with industry partners including Amazon, Collins Aerospace, Berkadia, HCL, Genpact, and Visakhapatnam/Hyderabad tech parks, along with GITAM's Venture Development Centre (VDC) for startup internships.",
+      "training_and_skill_development": "GCGC delivers structured aptitude, coding (DSA, Python, Java), mock assessment, and soft-skill modules as part of the academic curriculum starting from Year 2.",
+      "preparation_tips": "CSE students aiming for top internships should build strong Data Structures & Algorithms skills, maintain 7.5+ CGPA, complete cloud/AI projects on GitHub, and engage early with GCGC's coding bootcamps and VDC startup cohorts.",
+      "source_url": "https://www.gitam.edu"
+    },
+    "placements": {
+      "academic_year": "2023-24 / 2024-25 Placement Overview",
+      "summary": "Placements at GITAM Visakhapatnam are managed by the GITAM Career Guidance Centre (GCGC), connecting graduates with IT services, fintech, aerospace, and product companies across its three campuses.",
+      "placement_process": "Students register with GCGC in their pre-final/final year, attend company pre-placement talks, clear online coding/aptitude assessments, and participate in technical and HR interviews.",
+      "placement_training": "GCGC provides multi-semester career preparation including competitive coding training, quantitative aptitude, verbal/communication workshops, domain-specific bootcamps, and mock interviews.",
+      "verified_recruiters": [
+        "Amazon",
+        "HCL",
+        "Genpact",
+        "Collins Aerospace",
+        "Berkadia",
+        "Reliance",
+        "TCS",
+        "Infosys",
+        "Cognizant",
+        "Accenture"
+      ],
+      "placement_statistics": "Based on recent institutional and NIRF-referenced reports (2023-24 / 2024-25): the B.Tech median salary package typically hovers around ₹4.8 LPA across the graduating cohort, while higher individual packages are secured in product/software and specialized engineering roles (exact current-batch highest CTC and branch-wise placement percentages should be checked in GITAM's annual GCGC disclosure).",
+      "career_development_services": "Includes Venture Development Centre (VDC) startup incubation, higher-education advising (GRE/GMAT/GATE), and alumni mentoring.",
+      "verification_status": "Median package (~₹4.8 LPA) and named recruiters are grounded in published institutional/NIRF summaries; exact current-year branch-wise figures vary annually.",
+      "source_url": "https://www.gitam.edu"
+    }
+  },
+  "jntuk-kakinada": {
+    "admissions": {
+      "academic_year": "2024-25 / 2025-26 Admission Cycle",
+      "summary": "Admissions to the 4-year B.Tech programs at JNTUK University College of Engineering Kakinada (UCEK) are conducted strictly through the state-level AP EAPCET examination and APSCHE centralized web counselling.",
+      "eligibility_criteria": "Candidates must have passed 10+2 (Intermediate) with Physics, Chemistry, and Mathematics with at least 45% aggregate marks (40% for reserved categories) and hold a valid rank in AP EAPCET. Diploma holders are eligible for 2nd-year lateral entry through AP ECET.",
+      "entrance_exams": [
+        "AP EAPCET (formerly AP EAMCET) – primary entrance exam for regular & self-financed B.Tech seats",
+        "AP ECET – for Diploma Lateral Entry",
+        "GATE / AP PGECET – for M.Tech admissions",
+        "AP ICET – for MBA/MCA"
+      ],
+      "admission_process_steps": [
+        "Register and appear for the AP EAPCET exam conducted on behalf of APSCHE.",
+        "Once ranks are released, register on the APSCHE AP EAPCET counselling portal and pay the processing fee.",
+        "Complete certificate verification (online or at designated Help Line Centres).",
+        "Exercise web options selecting JNTUK UCEK (College Code: JNTK for regular / JNTKSF for self-finance) and desired branches.",
+        "Download the provisional allotment order upon seat allocation.",
+        "Self-report online and submit original certificates at JNTUK UCEK Kakinada."
+      ],
+      "counselling_process": "Seats are allocated purely on AP EAPCET merit rank following Andhra Pradesh state reservation rules (OC, BC-A/B/C/D/E, SC, ST, EWS, Women, NCC, Sports, CAP, PH). High-demand branches like CSE typically close within the top few thousand ranks for open category.",
+      "required_documents": [
+        "AP EAPCET Hall Ticket & Rank Card",
+        "APSCHE Provisional Allotment Order",
+        "SSC / 10th Marks Memo",
+        "Intermediate / 10+2 Marks Memo and Pass Certificate",
+        "Study Certificates (Class 6 to Intermediate)",
+        "Transfer Certificate (TC)",
+        "Caste / EWS / Income Certificate (for reservation / fee reimbursement)",
+        "Aadhaar Card and passport-size photos"
+      ],
+      "important_notes": "Pay close attention during APSCHE web counselling to distinguish between Regular (subsidized) and Self-Financed (higher fee) branch codes at JNTUK Kakinada.",
+      "source_url": "https://www.jntuk.edu.in"
+    },
+    "courses": {
+      "academic_year": "2024-25 / 2025-26 Academic Catalog",
+      "summary": "JNTUK University College of Engineering Kakinada (UCEK) offers 4-year B.Tech programs across core, circuital, and specialized petrochemical/chemical branches, alongside M.Tech, MBA, MCA, Integrated B.Tech+M.Tech, and Ph.D. programs.",
+      "btech_branches": [
+        "Computer Science and Engineering (CSE)",
+        "Electronics and Communication Engineering (ECE)",
+        "Electrical and Electronics Engineering (EEE)",
+        "Mechanical Engineering (ME)",
+        "Civil Engineering (CE)",
+        "Chemical Engineering",
+        "Petroleum Engineering / Petrochemical Engineering"
+      ],
+      "other_major_courses": [
+        "International Collaborative / Dual-Degree B.Tech + M.Tech tracks (select specializations)",
+        "M.Tech (2 years) in CSE, VLSI & Embedded Systems, Power Systems, CAD/CAM, Structural Engineering, Soil Mechanics, Petroleum, etc.",
+        "MBA & MCA (2 years)",
+        "Ph.D. programs across all Engineering & Science departments"
+      ],
+      "course_duration": "B.Tech: 4 years (8 semesters); Lateral Entry: 3 years; M.Tech/MBA/MCA: 2 years.",
+      "specializations": "B.Tech students can pursue honours or minor degrees under updated JNTUK R20/R23 academic regulations, and select electives in AI/ML, IoT, VLSI, Renewable Energy, and Process Engineering.",
+      "academic_structure": "Autonomous constituent college curriculum with two mid-term internal exams and one end-semester exam per semester, mandatory skill-oriented labs, and APSCHE-mandated internships.",
+      "important_notes": "Branches such as Chemical and Petroleum/Petrochemical are often structured under Self-Finance or specialized fee categories; verify exact branch status in the annual EAPCET brochure.",
+      "source_url": "https://www.jntuk.edu.in"
+    },
+    "fees": {
+      "academic_year": "2024-25 / 2025-26 Fee Structure",
+      "summary": "JNTUK Kakinada offers highly subsidized tuition (~₹40,000–₹42,000 per year) for regular B.Tech branches, while Self-Financed / Special B.Tech branches cost approximately ₹1,80,000 per year.",
+      "tuition_fees": "Regular B.Tech Branches (e.g., CSE/ECE/EEE/ME/CE regular quota): approximately ₹40,000 to ₹42,000 per year (around ₹41,200–₹50,000 including minor university charges). Self-Financed / Special B.Tech tracks (such as Chemical, Petroleum, Petrochemical, or specialized self-finance seats): approximately ₹1,80,000 per year.",
+      "other_fee_components": "Nominal registration, laboratory, library, and semester exam fees (~₹2,500–₹6,000 per year, approximate).",
+      "hostel_and_mess_fees": "University hostels for boys and girls are available on campus. Approximate combined room rent and dividing mess charges range from ₹30,000 to ₹48,000 per year (varies monthly based on actual dividing mess expenditure).",
+      "scholarships_and_concessions": "Eligible students joining regular Convener Quota seats can claim full/partial tuition fee reimbursement and hostel allowance under Andhra Pradesh government schemes (Jagananna Vidya Deevena / Vasathi Deevena via Jnanabhumi), subject to income and 75% attendance rules.",
+      "payment_information": "Annual tuition is paid through SBI Collect / university challan during admission and yearly registration.",
+      "verification_status": "Verified public university fee bands (2024-25 reference); exact current-year APSCHE notified fees apply at allotment.",
+      "source_url": "https://www.jntuk.edu.in"
+    },
+    "internships": {
+      "academic_year": "2024-25 / 2025-26 Internship Structure",
+      "summary": "Under APSCHE and JNTUK academic regulations, B.Tech students complete mandatory summer internships and a final-year semester internship across software, refinery/petrochemical, and core engineering sectors.",
+      "internship_opportunities": "Kakinada's coastal industrial belt provides unique internship access in oil, gas, and fertilizers (ONGC, GAIL, Reliance Gas, Coromandel, Nagarjuna Fertilizers, Kakinada Port) for Petroleum, Chemical, Mechanical, and EEE students, while CSE/ECE students intern at Hyderabad, Bengaluru, and Visakhapatnam software/VLSI firms.",
+      "internship_process": "Students complete short-term summer internships (after 2nd and 3rd year) plus an industry/research internship in the 8th semester. The Training & Placement Cell issues official internship permissions, and departments assess progress via seminar presentations and project reports.",
+      "industry_connections": "Collaborations with ONGC/energy companies in the Krishna-Godavari basin, AICTE EduSkills virtual internships, and IT recruiters.",
+      "training_and_skill_development": "Technical clubs, IEEE/CSI student branches, university coding bootcamps, and skill-oriented courses embedded directly in R20/R23 curricula.",
+      "preparation_tips": "Core and Petroleum/Chemical students should target KG-basin energy & fertilizer internships early in their 3rd year; CSE/ECE students should pair competitive coding (DSA) with full-stack or embedded projects.",
+      "source_url": "https://www.jntuk.edu.in"
+    },
+    "placements": {
+      "academic_year": "2024-25 Placement Highlights",
+      "summary": "JNTUK UCEK's Training & Placement Cell attracts top global product tech firms as well as high-volume IT recruiters and core engineering organizations, delivering strong ROI.",
+      "placement_process": "Eligible final-year students register with the UCEK Placement Cell, attend pre-placement briefings, clear online coding/aptitude screenings, and complete technical and HR interview rounds.",
+      "placement_training": "Departmental placement coordinators and student placement cells conduct aptitude prep, coding mock tests, GD practice, and alumni-mentored interview prep, alongside a strong peer ecosystem for GATE/PSU preparation.",
+      "verified_recruiters": [
+        "Google",
+        "Flipkart",
+        "Commvault",
+        "Darwinbox",
+        "TCS",
+        "Accenture",
+        "Tech Mahindra",
+        "HCL",
+        "Zomato",
+        "Core Engineering & PSU Firms"
+      ],
+      "placement_statistics": "In 2024-25 placement disclosures, top individual offers reached up to ₹67 LPA (Google, CSE), along with notable marquee offers such as Commvault (~₹35 LPA), Flipkart (~₹32.5 LPA), and Darwinbox (~₹16.3 LPA). Across the broader UG cohort, NIRF/institutional reports indicate a median package of approximately ₹5.0 LPA, with average packages typically ranging from ₹4.0 LPA to ₹6.0 LPA depending on branch.",
+      "career_development_services": "Career counselling, GATE/GRE/IES guidance, and startup/innovation support via JNTUK's incubation centre.",
+      "verification_status": "Named marquee offers and ~₹5.0 LPA median figure are grounded in 2024-25 NIRF and college disclosures; branch-wise placement percentages vary annually.",
+      "source_url": "https://www.jntuk.edu.in"
+    }
+  },
+  "jntua-anantapur": {
+    "admissions": {
+      "academic_year": "2024-25 / 2025-26 Admission Cycle",
+      "summary": "JNTUA College of Engineering, Anantapur (JNTUACEA) admits B.Tech students strictly on merit through the state-level AP EAPCET examination and APSCHE centralized web counselling.",
+      "eligibility_criteria": "Candidates must have passed 10+2 (Intermediate or equivalent) with Mathematics, Physics, and Chemistry securing at least 45% aggregate marks (40% for reserved categories), and must obtain a valid rank in AP EAPCET. Diploma holders enter the 2nd year via AP ECET.",
+      "entrance_exams": [
+        "AP EAPCET (formerly AP EAMCET) – primary entrance test for 4-year B.Tech",
+        "AP ECET – for Diploma Lateral Entry",
+        "GATE / AP PGECET – for M.Tech admissions",
+        "AP ICET – for MBA/MCA"
+      ],
+      "admission_process_steps": [
+        "Appear for AP EAPCET conducted by APSCHE.",
+        "Register on the APSCHE AP EAPCET counselling portal after rank declaration.",
+        "Verify academic, local area, and category certificates online or at a Help Line Centre.",
+        "Select JNTUA College of Engineering Anantapur (College Code: JNUA) and preferred B.Tech branches in web options.",
+        "Receive seat allotment order in counselling rounds.",
+        "Self-report online and submit original certificates physically at JNTUACEA Anantapur."
+      ],
+      "counselling_process": "All seats are filled through APSCHE web counselling based on merit rank, state reservation policies (OC, BC, SC, ST, EWS), and SVU/Rayalaseema local area regulations. There is no private management quota for regular seats.",
+      "required_documents": [
+        "AP EAPCET Hall Ticket & Rank Card",
+        "APSCHE Provisional Seat Allotment Order",
+        "10th / SSC Certificate",
+        "10+2 / Intermediate Marks Memo and Pass Certificate",
+        "Study Certificates (Class 6 to Intermediate)",
+        "Transfer Certificate (TC)",
+        "Caste / EWS / Income Certificate (if applicable)",
+        "Aadhaar Card and passport-size photographs"
+      ],
+      "important_notes": "Closing ranks for CSE and ECE are competitive under AP EAPCET; verify category-wise previous-year cutoff ranks before locking web options.",
+      "source_url": "https://www.jntua.ac.in"
+    },
+    "courses": {
+      "academic_year": "2024-25 / 2025-26 Academic Catalog",
+      "summary": "JNTUA CEA offers 4-year B.Tech programs across core, circuital, and specialized branches, alongside M.Tech, MBA, MCA, and Ph.D. programs.",
+      "btech_branches": [
+        "Computer Science & Engineering (CSE)",
+        "Electronics & Communication Engineering (ECE)",
+        "Electrical & Electronics Engineering (EEE)",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Chemical Engineering",
+        "Biomedical Engineering (check annual seat matrix availability)"
+      ],
+      "other_major_courses": [
+        "M.Tech (2 years) in CSE, Artificial Intelligence, Digital Electronics & Communication Systems, Control Systems, Power & Industrial Drives, CAD/CAM, Structural Engineering, Nano Technology, etc.",
+        "MBA & MCA (2 years)",
+        "Ph.D. research programs across Engineering and Sciences"
+      ],
+      "course_duration": "B.Tech: 4 years (8 semesters); Lateral Entry: 3 years; M.Tech/MBA/MCA: 2 years.",
+      "specializations": "Under updated JNTUA autonomous regulations, B.Tech students can earn Honours or Minor degrees and take elective tracks in AI/ML, IoT, VLSI, Renewable Energy, and Industrial Automation.",
+      "academic_structure": "Autonomous constituent college following credit-based continuous assessment, semester exams, skill-oriented lab courses, and mandatory APSCHE internships.",
+      "important_notes": "Confirm exact current-year branch intake (especially specialized branches like Biomedical) in the APSCHE EAPCET seat matrix.",
+      "source_url": "https://www.jntua.ac.in"
+    },
+    "fees": {
+      "academic_year": "2024-25 / 2025-26 Fee Structure",
+      "summary": "As a premier government constituent college, JNTUA CEA offers highly affordable tuition—typically around ₹35,000 to ₹40,000 per year for regular Convener Quota seats (approx. ₹1.40 Lakhs total for 4 years), with state fee reimbursement available for eligible students.",
+      "tuition_fees": "Regular Convener Quota: approximately ₹35,000 to ₹40,000 per year (totaling roughly ₹1,40,000 over the 4-year B.Tech program, though specific government orders may set base tuition around ₹10,000–₹35,000 plus special fees; self-sponsored seats if any carry higher fees).",
+      "other_fee_components": "Nominal library, laboratory, sports, and semester examination fees (~₹2,500–₹5,000 per year, approximate).",
+      "hostel_and_mess_fees": "Government campus hostels are available for boys and girls. Combined hostel establishment and dividing monthly mess charges typically total around ₹28,000 to ₹45,000 per year (approximate, depending on monthly mess rates).",
+      "scholarships_and_concessions": "Eligible students (SC/ST/BC/EBC/Minority/Kapu under income thresholds) can claim complete or partial tuition fee reimbursement and hostel maintenance allowances through the Andhra Pradesh Jnanabhumi (Vidya Deevena / Vasathi Deevena) scheme.",
+      "payment_information": "Tuition and exam fees are paid online through SBI Collect / university challans per semester or academic year.",
+      "verification_status": "Grounded in 2024-25 public university fee disclosures; exact current-year government-fixed fee orders apply at APSCHE allotment.",
+      "source_url": "https://www.jntua.ac.in"
+    },
+    "internships": {
+      "academic_year": "2024-25 / 2025-26 Internship Framework",
+      "summary": "JNTUA CEA mandates summer and final-year internships aligned with APSCHE guidelines, enabling students to gain practical exposure in Bengaluru/Hyderabad tech firms and Rayalaseema's renewable energy and manufacturing clusters.",
+      "internship_opportunities": "Students pursue summer internships (after 4th and 6th semesters) and a 6-month 8th-semester internship in IT/software companies (especially in nearby Bengaluru/Hyderabad), solar/wind power projects around Anantapur, Kia/automotive supplier corridors, and research labs.",
+      "internship_process": "The Training & Placement Cell shares AICTE/EduSkills and corporate internship openings and issues Bonafide/NOC letters. Faculty supervisors monitor progress and evaluate final internship reports and presentations.",
+      "industry_connections": "Proximity to Bengaluru (~3.5–4 hours) and Anantapur's automotive/renewable-energy belt helps students access industrial training and off-campus/campus internships.",
+      "training_and_skill_development": "Includes coding workshops, IEEE/student technical clubs, GATE coaching study circles, and skill-oriented curriculum labs.",
+      "preparation_tips": "Since Anantapur is close to Bengaluru, actively apply to Bengaluru summer internships by February–March of your 3rd year, build strong DSA and project portfolios on GitHub, and use university NOC letters early.",
+      "source_url": "https://www.jntua.ac.in"
+    },
+    "placements": {
+      "academic_year": "2023-24 / 2024-25 Placement Overview",
+      "summary": "JNTUA CEA's Training & Placement Cell organizes aptitude/coding prep and campus drives with major IT services and engineering firms, with NIRF-reported UG median packages around ₹4.20 LPA and peak offers reaching up to ₹11 LPA.",
+      "placement_process": "Final-year students register with the JNTUA CEA Training & Placement Cell, attend pre-placement talks, clear online aptitude/coding tests, and attend technical and HR interviews.",
+      "placement_training": "Technical workshops, soft skills/communication training, aptitude test series, and coding bootcamps organized through the T&P cell and external training partners.",
+      "verified_recruiters": [
+        "TCS",
+        "Infosys",
+        "Wipro",
+        "Accenture",
+        "Cognizant",
+        "Capgemini",
+        "IBM",
+        "Genpact",
+        "FactSet",
+        "Hyundai",
+        "Zoho"
+      ],
+      "placement_statistics": "According to institutional placement metrics and NIRF reports (2023-24 / 2024-25 reference): the UG B.Tech median package stands at approximately ₹4.20 LPA, while highest recorded campus/off-campus-assisted packages scale up to around ₹11 LPA for top performers. A significant share of students also qualify for GATE and pursue M.Tech at IITs/NITs or PSU roles.",
+      "career_development_services": "Career guidance, GATE/GRE/UPSC preparation resources, and alumni interaction sessions.",
+      "verification_status": "Grounded in published NIRF/institutional reports; exact current-batch placement counts and branch-wise percentages vary each year.",
+      "source_url": "https://www.jntua.ac.in"
+    }
+  },
+  "vrsec-vijayawada": {
+    "admissions": {
+      "academic_year": "2024-25 / 2025-26 Admission Cycle (SAHE / VRSEC)",
+      "summary": "Velagapudi Ramakrishna Siddhartha Engineering College (VRSEC, Vijayawada), now operating as the School of Engineering under Siddhartha Academy of Higher Education (SAHE, Deemed-to-be University), admits B.Tech students through AP EAPCET, SEEE (Siddhartha Engineering Entrance Exam), and JEE Main.",
+      "eligibility_criteria": "Candidates must have passed 10+2 (Intermediate) with Physics, Chemistry, and Mathematics with a minimum of 45%–60% aggregate marks (exact minimum depends on Convener vs. University/SEEE admission category) and hold a valid rank/score in AP EAPCET, SEEE, or JEE Main.",
+      "entrance_exams": [
+        "AP EAPCET (Convener / State Counselling pathways)",
+        "SEEE (Siddhartha Engineering Entrance Exam) – university-level entrance test",
+        "JEE Main valid scores",
+        "AP ECET (for Diploma Lateral Entry)"
+      ],
+      "admission_process_steps": [
+        "Apply either via APSCHE AP EAPCET web counselling (for state-quota seats) or directly via the SAHE/VRSEC admission portal for SEEE/University/Management seats.",
+        "Appear for SEEE (if applying through the university test pathway) or submit AP EAPCET / JEE Main scorecards.",
+        "Participate in seat allotment / institutional counselling based on merit rank and branch availability.",
+        "Verify original academic and category documents.",
+        "Pay the one-time admission fee (₹10,000 as per SAHE disclosure) and applicable first-year tuition fee to confirm admission."
+      ],
+      "counselling_process": "With VRSEC's transition under Siddhartha Academy of Higher Education (Deemed-to-be University), admissions follow both university-level SEEE/JEE merit counselling and state-level EAPCET protocols as notified each academic year.",
+      "required_documents": [
+        "10th Class / SSC Marks Memo",
+        "10+2 / Intermediate Marks Memo and Pass Certificate",
+        "AP EAPCET / SEEE / JEE Main Rank Card & Admit Card",
+        "Provisional Seat Allotment Letter",
+        "Transfer Certificate (TC) & Conduct/Study Certificates",
+        "Aadhaar Card and passport-size photographs",
+        "Caste / Income Certificate (if applicable)"
+      ],
+      "important_notes": "Because VRSEC transitioned to Deemed University status under SAHE, applicants should verify the current year's seat-sharing split between AP EAPCET and SEEE on siddhartha.edu.in / vrsiddhartha.ac.in.",
+      "source_url": "https://www.vrsiddhartha.ac.in"
+    },
+    "courses": {
+      "academic_year": "2024-25 / 2025-26 Academic Catalog",
+      "summary": "VRSEC (SAHE School of Engineering) offers 4-year B.Tech degrees across nine major specializations spanning computing, AI, electronics, and core engineering, alongside M.Tech, MBA, MCA, and Ph.D. programs.",
+      "btech_branches": [
+        "Computer Science & Engineering (CSE)",
+        "Information Technology (IT)",
+        "CSE (Artificial Intelligence & Machine Learning)",
+        "Artificial Intelligence & Data Science (AI & DS)",
+        "Electronics and Communication Engineering (ECE)",
+        "Electrical and Electronics Engineering (EEE)",
+        "Mechanical Engineering (ME)",
+        "Civil Engineering (CE)",
+        "Electronics and Instrumentation Engineering (EIE)"
+      ],
+      "other_major_courses": [
+        "M.Tech (2 years) in CSE, VLSI Design & Embedded Systems, Power Systems Engineering, CAD/CAM, Structural Engineering, Data Science",
+        "MBA (2 years) & MCA (2 years)",
+        "Ph.D. research programs in Engineering and Sciences"
+      ],
+      "course_duration": "B.Tech: 4 years (8 semesters); Lateral Entry: 3 years; M.Tech/MBA/MCA: 2 years.",
+      "specializations": "Dedicated B.Tech tracks in AI & ML and AI & Data Science, plus minors/honours pathways and industry-certified electives in cloud computing, cybersecurity, robotics, and industrial automation.",
+      "academic_structure": "Outcome-Based Education (OBE) curriculum with continuous internal evaluations, mini-projects, skill labs, and industry-supported centres of excellence.",
+      "important_notes": "All major B.Tech programs have strong NBA/NAAC accreditation history.",
+      "source_url": "https://www.vrsiddhartha.ac.in"
+    },
+    "fees": {
+      "academic_year": "2024-25 / 2025-26 Official SAHE B.Tech Fee Disclosure",
+      "summary": "Under SAHE's published B.Tech fee disclosure (2024-25), annual tuition varies by branch tier: ₹2,25,000/year for CSE/IT/AI branches, ₹1,50,000/year for ECE, and ₹80,000/year for EEE, Civil, Mechanical, and EIE, plus a ₹10,000 one-time admission fee.",
+      "tuition_fees": "Published SAHE/VRSEC B.Tech annual tuition (2024-25): CSE, IT, CSE (AI & ML), and AI & DS: ₹2,25,000 per year. ECE: ₹1,50,000 per year. EEE, Civil Engineering, Mechanical Engineering, and EIE: ₹80,000 per year. (Note: Any seats filled under separate state-regulated quotas or future academic revisions may differ.)",
+      "other_fee_components": "One-time Admission Fee: ₹10,000 across B.Tech branches. Semester examination and registration fees apply separately per university rules.",
+      "hostel_and_mess_fees": "Separate hostel facilities are available for boys and girls; approximate annual hostel and mess charges generally range between ₹75,000 and ₹1,10,000 per year depending on AC/Non-AC accommodation (verify exact current tariff with the Hostel Office).",
+      "scholarships_and_concessions": "Merit scholarships / tuition concessions for top SEEE/JEE/EAPCET rankers and eligible state-scholarship holders (where applicable to state-quota admits) are governed by SAHE and AP government norms.",
+      "payment_information": "Tuition is payable annually or semester-wise via online portal/bank transfer as per the admission fee schedule.",
+      "verification_status": "Branch-wise tuition figures (₹2.25L / ₹1.50L / ₹80k) and ₹10,000 admission fee reflect published SAHE/VRSEC disclosures for 2024-25.",
+      "source_url": "https://www.vrsiddhartha.ac.in"
+    },
+    "internships": {
+      "academic_year": "2024-25 / 2025-26 Internship Ecosystem",
+      "summary": "VRSEC's Industry Relations & Placement (IR&P) Cell integrates industry internships into the final year and summer breaks, leveraging strong corporate partnerships in Vijayawada, Hyderabad, and Bengaluru.",
+      "internship_opportunities": "Students complete 4–8 week summer internships and 6-month 8th-semester internships across software product firms, fintech (Wells Fargo, Amazon, Cisco), IT services, embedded/IoT labs, and civil/mechanical infrastructure projects.",
+      "internship_process": "The IR&P Cell conducts internship drives with partner recruiters (many leading directly to PPOs or full-time conversion), coordinates AICTE/EduSkills virtual internships, and tracks weekly faculty-mentored progress.",
+      "industry_connections": "Active industry-sponsored labs and MoUs with Cisco Networking Academy, AWS, Pega Systems, Virtusa, and regional core engineering industries around Vijayawada-Guntur.",
+      "training_and_skill_development": "Structured training from 2nd year onward includes competitive coding, Pega/cloud certifications, full-stack development, and communication/aptitude readiness.",
+      "preparation_tips": "VRSEC has strong Pega, Cisco, and product-company pipelines—pursue relevant technical certifications in 3rd year, maintain 7.5+ CGPA with zero backlogs, and build strong DSA skills for marquee internship conversions.",
+      "source_url": "https://www.vrsiddhartha.ac.in"
+    },
+    "placements": {
+      "academic_year": "2024-25 Placement Overview",
+      "summary": "VRSEC is known for high-volume, consistent campus placements coordinated by its Industry Relations & Placement (IR&P) Cell, generating 1,200+ job offers annually with top packages reaching up to ₹48.20 LPA.",
+      "placement_process": "Campus drives begin in the 7th semester. Eligible students register on the IR&P portal, attend pre-placement talks, clear online technical/aptitude tests, and undergo technical and HR interviews.",
+      "placement_training": "Dedicated placement training covers quantitative aptitude, logical reasoning, DSA & coding practice, domain certifications (e.g., Pega, Cloud), group discussions, and mock interviews.",
+      "verified_recruiters": [
+        "Amazon",
+        "Wells Fargo",
+        "Cisco",
+        "Pega Systems",
+        "Virtusa",
+        "Infosys",
+        "TCS",
+        "Deloitte",
+        "IBM",
+        "Wipro",
+        "Accenture",
+        "Cognizant",
+        "Tech Mahindra"
+      ],
+      "placement_statistics": "Based on 2024-25 institutional disclosures: the highest package recorded has reached up to ₹48.20 LPA (Amazon), while average packages typically range from ₹5.0 LPA to ₹6.0 LPA depending on branch (with higher averages in CSE/IT/AI compared to core branches). Total annual offers consistently exceed 1,200+ across graduating batches.",
+      "career_development_services": "IR&P Cell career mentoring, higher-studies guidance (GATE/GRE), and entrepreneurship support.",
+      "verification_status": "Highest package (₹48.20 LPA), 1,200+ offer volume, and average range (₹5.0–₹6.0 LPA) reflect published institutional summaries.",
+      "source_url": "https://www.vrsiddhartha.ac.in"
+    }
+  },
+  "gmrit-rajam": {
+    "admissions": {
+      "academic_year": "2024-25 / 2025-26 Admission Cycle",
+      "summary": "GMR Institute of Technology (GMRIT), Rajam admits B.Tech students primarily through AP EAPCET state counselling (Category-A Convener Quota) and merit-based JEE Main / AP EAPCET management admissions (Category-B), while transitioning under Deemed-to-be University status.",
+      "eligibility_criteria": "Candidates must have passed 10+2 (Intermediate) with Physics, Chemistry, and Mathematics with at least 45% aggregate marks (40% for reserved categories) and qualify in AP EAPCET (or hold valid JEE Main scores for Category-B/merit admissions). Diploma holders enter 2nd year via AP ECET.",
+      "entrance_exams": [
+        "AP EAPCET (primary exam for Convener Quota admissions)",
+        "JEE Main (accepted under merit / Category-B pathways)",
+        "AP ECET (for Diploma Lateral Entry)",
+        "GATE / AP PGECET (for M.Tech)"
+      ],
+      "admission_process_steps": [
+        "Appear for AP EAPCET (or JEE Main for Category-B/institutional merit).",
+        "For Convener Quota: register on the APSCHE AP EAPCET counselling portal, verify certificates, and select GMRIT Rajam (College Code: GMRI) in web options.",
+        "For Category-B / Management seats: apply directly via gmrit.edu.in when institutional admission notifications open.",
+        "Download the provisional allotment order upon seat allocation.",
+        "Report at the GMRIT Rajam campus with original certificates and complete admission & scholarship formalities."
+      ],
+      "counselling_process": "70% of seats (Category-A) are traditionally allotted via APSCHE centralized web counselling based on AP EAPCET rank and state reservations, while remaining Category-B seats are filled transparently by the institution based on JEE Main / EAPCET / 10+2 merit as per statutory norms.",
+      "required_documents": [
+        "AP EAPCET / JEE Main Rank Card & Hall Ticket",
+        "APSCHE Seat Allotment Order (for Convener Quota)",
+        "10th Class / SSC Certificate",
+        "10+2 / Intermediate Marks Memo and Pass Certificate",
+        "Study Certificates (Class 6 to Intermediate)",
+        "Transfer Certificate (TC)",
+        "Caste / EWS / Income Certificate (if applicable)",
+        "Aadhaar Card and passport-size photos"
+      ],
+      "important_notes": "GMRIT has transitioned toward Deemed-to-be University status; check gmrit.edu.in for any updated university-level entrance/counselling notices for upcoming cycles.",
+      "source_url": "https://gmrit.edu.in"
+    },
+    "courses": {
+      "academic_year": "2024-25 / 2025-26 Academic Catalog",
+      "summary": "GMRIT Rajam offers 11 B.Tech specializations spanning computing, AI/ML, cybersecurity, electronics, chemical, power, civil, and mechanical engineering, along with M.Tech and Ph.D. programs.",
+      "btech_branches": [
+        "Computer Science and Engineering (CSE)",
+        "CSE – Artificial Intelligence & Machine Learning (AI & ML)",
+        "CSE – Artificial Intelligence & Data Science (AI & DS)",
+        "CSE – Cyber Security",
+        "Information Technology (IT)",
+        "Electronics and Communication Engineering (ECE)",
+        "Electrical and Electronics Engineering (EEE)",
+        "Mechanical Engineering",
+        "Civil Engineering",
+        "Chemical Engineering",
+        "Power Engineering"
+      ],
+      "other_major_courses": [
+        "M.Tech (2 years) in CSE, VLSI Design, Digital Electronics & Communication Systems, Environmental Engineering, Power Electronics & Drives, Thermal Engineering, Transportation Engineering",
+        "Ph.D. programs in Engineering and Applied Sciences"
+      ],
+      "course_duration": "B.Tech: 4 years (8 semesters); Lateral Entry: 3 years; M.Tech: 2 years.",
+      "specializations": "Dedicated streams in AI & ML, AI & DS, Cyber Security, and rare core specializations like Power Engineering and Chemical Engineering, supported by Honors and Minor degree options.",
+      "academic_structure": "Outcome-based autonomous curriculum with a hallmark Full-Semester Practice School / Industrial Internship integrated into the senior year.",
+      "important_notes": "Multiple B.Tech programs at GMRIT hold NBA accreditation and NAAC 'A' grade institutional accreditation.",
+      "source_url": "https://gmrit.edu.in"
+    },
+    "fees": {
+      "academic_year": "2024-25 / 2025-26 Fee Overview (Approximate)",
+      "summary": "Total 4-year B.Tech tuition fees at GMRIT Rajam generally range between ₹6.0 Lakhs and ₹12.57 Lakhs depending on branch and admission pathway (Convener/State-regulated vs. University/Category-B), with major merit scholarships for top AP EAPCET rankers.",
+      "tuition_fees": "Approximate 4-year B.Tech tuition range (2024-25 disclosures): Core/traditional branches (Civil, Mechanical, Chemical, Power) generally fall toward the lower end (~₹6.0 Lakhs to ₹8.0 Lakhs total), while CSE and specialized AI/Cyber Security/IT tracks range higher up to ~₹10.0–₹12.57 Lakhs total under university/non-subsidized slabs (note: AP EAPCET Convener fees may follow state-regulated HERMC slabs; confirm exact branch & quota fee at counselling).",
+      "other_fee_components": "One-time admission/caution fee and per-semester exam/skill-certification charges apply separately.",
+      "hostel_and_mess_fees": "GMRIT operates a residential campus in Rajam. Approximate hostel and mess charges run up to ~₹90,000 to ₹99,000 per year depending on room type (exact current tariffs are published by the Hostel Office).",
+      "scholarships_and_concessions": "High-ranking AP EAPCET qualifiers (e.g., ranks under 5,000) are frequently eligible for substantial or full tuition and hostel fee waivers under GMRIT's merit scholarship policy. Eligible Convener Quota students can also avail AP government fee reimbursement schemes.",
+      "payment_information": "Fees are collected semester-wise/annually via the GMRIT student payment portal or bank challan.",
+      "verification_status": "Approximate total range (~₹6.0L–₹12.57L) and hostel ceiling (~₹99k/year) reflect 2024-25 published summaries; exact annual fee depends on admission quota and current-year notifications.",
+      "source_url": "https://gmrit.edu.in"
+    },
+    "internships": {
+      "academic_year": "2024-25 / 2025-26 Practice School & Internship Model",
+      "summary": "GMRIT is well-known for its mandatory Full-Semester Industry Practice / Internship model, giving every B.Tech student real workplace experience before graduation across GMR Group enterprises, core industries, and IT companies.",
+      "internship_opportunities": "Every B.Tech student completes a structured full-semester (6-month) internship or Practice School project in their 7th/8th semester alongside summer training. Domains include software/IT, power plants & airports (via GMR Group ecosystems), civil infrastructure, chemical processing, and VLSI/embedded systems.",
+      "internship_process": "GMRIT's Training, Placement & Development Cell coordinates industry placements for internships, assigns an industry mentor and a faculty guide, and evaluates students through periodic reviews and final project viva.",
+      "industry_connections": "Backed by the GMR Group (infrastructure, airports, energy, highways) plus IT partners such as TCS, Infosys, L&T Mindtree, HCL, and IBM.",
+      "training_and_skill_development": "Dedicated campus skill centres (Full Stack, Cloud, CAD/CAE, PLC/Automation) and coding bootcamps run from the 2nd year onward to ensure internship readiness.",
+      "preparation_tips": "Take advantage of GMRIT's full-semester internship structure by maintaining 7.5+ CGPA, building domain skills early (DSA/web dev for IT; MATLAB/AutoCAD/Power Systems for core), and treating your Practice School internship as a Pre-Placement Offer (PPO) interview.",
+      "source_url": "https://gmrit.edu.in"
+    },
+    "placements": {
+      "academic_year": "2024-25 Placement Overview",
+      "summary": "GMRIT's Training, Placement & Development Cell consistently reports around 95% placement conversion for eligible and registered students, with top offers reaching ₹31–₹40+ LPA in strong cycles and typical average/median packages around ₹3.6–₹4.55 LPA.",
+      "placement_process": "Students register with the T&P Cell before the 7th semester, attend Campus Recruitment Training, participate in company pre-placement talks, clear online aptitude/coding rounds, and complete technical and HR interviews.",
+      "placement_training": "Comprehensive multi-semester training in aptitude, verbal communication, coding (C/Python/Java/DSA), domain mock tests, and group discussion workshops.",
+      "verified_recruiters": [
+        "TCS",
+        "Infosys",
+        "GMR Group",
+        "Cognizant",
+        "Accenture",
+        "HCL",
+        "IBM",
+        "L&T Mindtree",
+        "Wipro"
+      ],
+      "placement_statistics": "Based on 2024-25 institutional summaries: GMRIT reports roughly 95% placement success among eligible, registered candidates. Highest offers have ranged between ₹31 LPA and ₹40+ LPA in select peak cycles, while overall average/median packages across all branches generally sit around ₹3.6 LPA to ₹4.55 LPA.",
+      "career_development_services": "Career counselling, full-semester internship-to-job conversion support, GATE/higher-studies advising, and entrepreneurship cell activities.",
+      "verification_status": "Grounded in 2024-25 institutional disclosures; placement percentage applies to eligible registered students without active backlogs.",
+      "source_url": "https://gmrit.edu.in"
+    }
+  },
+  "mits-madanapalle": {
+    "admissions": {
+      "academic_year": "2024-25 / 2025-26 Admission Cycle",
+      "summary": "Madanapalle Institute of Technology & Science (MITS, Angallu/Madanapalle) admits B.Tech students primarily through AP EAPCET state counselling (Category-A Convener Quota) alongside JEE Main, MITSUCET, and Category-B / management merit pathways.",
+      "eligibility_criteria": "Candidates must have passed 10+2 (Intermediate or equivalent) with Physics, Chemistry, and Mathematics (or Vocational equivalents) securing at least 45%–50% aggregate marks (40% for reserved categories under state norms) and hold a valid rank in AP EAPCET, JEE Main, or MITSUCET. Diploma holders enter 2nd year via AP ECET.",
+      "entrance_exams": [
+        "AP EAPCET (formerly AP EAMCET) – primary exam for Convener Quota",
+        "JEE Main – accepted for Category-B / national merit pathways",
+        "MITSUCET – university/institutional entrance test where applicable",
+        "AP ECET (for Diploma Lateral Entry) and GATE / AP PGECET / AP ICET (for PG)"
+      ],
+      "admission_process_steps": [
+        "For Convener Quota: qualify in AP EAPCET, register on APSCHE web counselling, verify certificates, and select MITS Madanapalle (College Code: MITS) in web options.",
+        "For Management / Category-B / University Quota: apply via the official MITS admissions portal (mits.ac.in) with JEE Main, MITSUCET, or 10+2 marks.",
+        "Receive seat allotment notification.",
+        "Submit original educational, transfer, and category documents at MITS Angallu campus.",
+        "Complete tuition fee payment and registration."
+      ],
+      "counselling_process": "Convener seats are allotted transparently via APSCHE web counselling based on AP EAPCET rank and reservation rules; Category-B / university merit seats are allotted by MITS as per statutory guidelines.",
+      "required_documents": [
+        "AP EAPCET / JEE Main / MITSUCET Rank Card & Hall Ticket",
+        "APSCHE Seat Allotment Order (for Convener Quota)",
+        "10th Class / SSC Certificate",
+        "10+2 / Intermediate Marks Memo and Pass Certificate",
+        "Study Certificates (Class 6 to Intermediate)",
+        "Transfer Certificate (TC) & Conduct Certificate",
+        "Caste / EWS / Income Certificate (if applicable)",
+        "Aadhaar Card and passport-size photographs"
+      ],
+      "important_notes": "MITS has received Deemed-to-be-University recognition; applicants should check mits.ac.in for the latest entrance pathway updates (AP EAPCET vs. MITSUCET) for their admission year.",
+      "source_url": "https://mits.ac.in"
+    },
+    "courses": {
+      "academic_year": "2024-25 / 2025-26 Academic Catalog",
+      "summary": "MITS Madanapalle offers specialized 4-year B.Tech programs heavily focused on Computer Science, AI & Machine Learning, Data Science, Computer Science & Technology (CST), and core engineering, alongside M.Tech, MBA, MCA, and Ph.D. programs.",
+      "btech_branches": [
+        "Computer Science & Engineering (CSE)",
+        "CSE (Artificial Intelligence & Machine Learning - CAI)",
+        "CSE (Data Science - CSD)",
+        "Computer Science & Technology (CST)",
+        "Artificial Intelligence (AI)",
+        "Electronics & Communication Engineering (ECE)",
+        "Electrical & Electronics Engineering (EEE)",
+        "Mechanical Engineering",
+        "Civil Engineering"
+      ],
+      "other_major_courses": [
+        "M.Tech (2 years) in CSE, VLSI & Embedded Systems, Digital Electronics & Communication, Power Electronics, Structural Engineering, Machine Design",
+        "MBA (2 years) & MCA (2 years)",
+        "Ph.D. research programs across Engineering, Management, and Sciences"
+      ],
+      "course_duration": "B.Tech: 4 years (8 semesters); Lateral Entry: 3 years; M.Tech/MBA/MCA: 2 years.",
+      "specializations": "Broad computing portfolio separating CSE, AI, AI & ML, Data Science, and CST, alongside Honours/Minor credit options and industry-certified skill tracks.",
+      "academic_structure": "Outcome-Based Education (OBE) curriculum with continuous internal assessment, project-based learning, coding lab integration, and mandatory internships.",
+      "important_notes": "Verify exact branch acronyms (CSE, CAI, CSD, CST, AI) during APSCHE or university web options.",
+      "source_url": "https://mits.ac.in"
+    },
+    "fees": {
+      "academic_year": "2024-25 / 2025-26 Fee Overview",
+      "summary": "At MITS Madanapalle, Convener Quota (AP EAPCET) tuition typically ranges around ₹70,000 to ₹80,000 per year (eligible for state reimbursement), while Category-B / Management / un-aided computing streams can range higher up to ₹6.4–₹7.92 Lakhs total over 4 years.",
+      "tuition_fees": "Convener Quota (AP EAPCET): approximately ₹70,000 to ₹80,000 per year (subject to AP HERMC notifications). Management / Category-B / Un-aided specialized tracks (such as CSE and AI variants): total 4-year tuition fees can range approximately from ₹6.40 Lakhs to ₹7.92 Lakhs depending on the branch and admission year.",
+      "other_fee_components": "Nominal registration, laboratory, and semester examination fees apply separately.",
+      "hostel_and_mess_fees": "On-campus/affiliated hostel accommodation is available for boys and girls; approximate annual hostel and mess charges typically range from ₹65,000 to ₹90,000 per year depending on room type (verify exact current tariffs with the MITS Hostel Office).",
+      "scholarships_and_concessions": "Eligible AP EAPCET Convener Quota students can receive full or partial state tuition fee reimbursement (Jagananna Vidya Deevena / Post-Matric Scholarships) subject to government eligibility norms. Institutional merit incentives may also apply for top rankers.",
+      "payment_information": "Annual or semester fees are collected via the MITS student portal or designated bank challans.",
+      "verification_status": "Convener range (~₹70k–₹80k/yr) and Category-B total range (~₹6.4L–₹7.92L) reflect 2024-25 disclosures; exact current-year fees vary by quota.",
+      "source_url": "https://mits.ac.in"
+    },
+    "internships": {
+      "academic_year": "2024-25 / 2025-26 Internship Ecosystem",
+      "summary": "MITS facilitates mandatory summer and final-semester internships through its Industry Institute Interaction Cell (IIIC) and Training & Placement Cell, benefiting from its proximity to Bengaluru's tech corridor.",
+      "internship_opportunities": "B.Tech students complete summer internships (after 2nd/3rd year) and a final-semester internship across Bengaluru and Tirupati/Chennai tech hubs in software engineering, AI/data analytics, web development, embedded electronics, and manufacturing.",
+      "internship_process": "The Placement & IIIC teams coordinate AICTE-EduSkills virtual internships, corporate internship drives, and faculty-guided industry projects. Students submit verified internship logs and project presentations for academic credit.",
+      "industry_connections": "Collaborations with IT and engineering training networks (Cisco, AWS Academy, Microsoft/Red Hat learning programs) and Bengaluru-based startups/enterprises (~2.5–3 hours from Madanapalle).",
+      "training_and_skill_development": "Active student coding clubs, Python/Java/DSA training from Year 1/2, aptitude prep, and hackathon participation build early technical readiness.",
+      "preparation_tips": "Start building full-stack or AI/ML portfolio projects in your 2nd year, participate in AICTE EduSkills or Bengaluru summer internships, and maintain strong coding scores on platforms like HackerRank/LeetCode.",
+      "source_url": "https://mits.ac.in"
+    },
+    "placements": {
+      "academic_year": "2023-24 / 2024-25 Placement Overview",
+      "summary": "MITS Madanapalle's Training & Placement Cell supports consistent placements across CSE, CST, CAI, and ECE, with NIRF-reported UG median packages around ₹4.0 to ₹4.5 LPA and higher packages earned by top-performing coders.",
+      "placement_process": "Eligible final-year students register with the Placement Cell, undergo Campus Recruitment Training, attend pre-placement talks, clear online coding/aptitude assessments, and complete technical and HR interviews.",
+      "placement_training": "Structured multi-year placement training covers quantitative aptitude, verbal/soft skills, DSA & coding tests, technical mock interviews, and company-specific crash courses.",
+      "verified_recruiters": [
+        "Wipro",
+        "Cognizant",
+        "Infosys",
+        "TCS",
+        "Accenture",
+        "Tech Mahindra",
+        "Capgemini",
+        "HCL"
+      ],
+      "placement_statistics": "Based on institutional and NIRF-linked reports (2023-24 / 2024-25 reference): the UG 4-year engineering median salary package ranges around ₹4.0 LPA to ₹4.5 LPA. Higher packages above the median are secured by top performers in CSE/AI/CST product and tech roles (exact current-year highest CTC and branch-wise placement percentages are published annually on mits.ac.in).",
+      "career_development_services": "Career counselling, GATE/GRE/CAT higher-studies guidance, and entrepreneurship/innovation incubation support.",
+      "verification_status": "Median package range (~₹4.0–₹4.5 LPA) and primary IT recruiters are grounded in published NIRF/institutional summaries; exact current-year highest CTC varies annually.",
+      "source_url": "https://mits.ac.in"
+    }
+  }
+}
